@@ -1,7 +1,7 @@
 // NEG Plus PLLC — Service Worker
 // Hybrid cache strategy: network-first for HTML, cache-first for static assets
 
-const CACHE_NAME = 'negplushealth-v2';
+const CACHE_NAME = 'negplushealth-v3';
 
 const PRECACHE_ASSETS = [
   '/',
