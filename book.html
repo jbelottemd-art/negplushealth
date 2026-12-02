@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Alchemy of Agency | Jimmy Belotte, MD, PhD, MBA, FACOG</title>
+<meta name="description" content="The Alchemy of Agency: How Drug Development Really Happens — From Molecule to Metaphysics. A new book by Jimmy Belotte, MD, PhD, MBA, FACOG. Publishing January 27, 2027.">
+<link rel="icon" href="favicon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0B1F40">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="NEG Plus PLLC">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="apple-touch-icon" sizes="152x152" href="icon-152.png">
+<link rel="apple-touch-icon" sizes="144x144" href="icon-144.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
+
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8D4EV2M8DX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-8D4EV2M8DX');
+</script>
+
+<style>
+:root {
+  --black: #111111;
+  --charcoal: #1E1E1E;
+  --gold: #B8860B;
+  --gold-light: #D4A830;
+  --gold-pale: #FBF5E0;
+  --gold-mid: #C9A030;
+  --navy: #1B2E59;
+  --navy-mid: #2D4475;
+  --navy-light: #778DA9;
+  --cream: #FAF8F3;
+  --cream-dark: #F0EBE0;
+  --gray: #5A5A5A;
+  --gray-lt: #8A8A8A;
+  --white: #FFFFFF;
+  --text-dark: #111111;
+  --text-mid: #444444;
+  --border: #E5DDD0;
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.65; color: var(--text-dark); background: var(--white);
+}
+
+/* ─── NAV ─── */
+nav {
+  position: sticky; top: 0; z-index: 1000;
+  background: var(--white);
+  border-bottom: 3px solid var(--gold);
+  box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+}
+.nav-inner {
+  max-width: 1280px; margin: 0 auto;
+  padding: 0 2rem;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 80px;
+}
+.nav-logo { display: flex; align-items: center; gap: 16px; text-decoration: none; flex-shrink: 0; }
+.nav-logo img { height: 54px; width: auto; display: block; }
+.nav-logo-sub { font-size: 0.62rem; font-weight: 700; color: var(--navy-mid); text-transform: uppercase; letter-spacing: 2px; line-height: 1.5; border-left: 2px solid var(--gold); padding-left: 14px; }
+.nav-links { display: flex; list-style: none; align-items: center; gap: 0; }
+.nav-links a { display: block; padding: 0 1.1rem; height: 80px; line-height: 80px; font-size: 0.8rem; font-weight: 600; text-decoration: none; color: var(--gray); text-transform: uppercase; letter-spacing: 0.8px; border-bottom: 3px solid transparent; margin-bottom: -3px; transition: color 0.2s, border-color 0.2s; white-space: nowrap; }
+.nav-links a:hover, .nav-links a.active { color: var(--black); border-bottom-color: var(--gold); }
+.nav-cta { background: var(--gold) !important; color: var(--white) !important; border-radius: 50px; padding: 0 1.5rem !important; height: 42px !important; line-height: 42px !important; margin: auto 0; border-bottom: none !important; letter-spacing: 0.5px !important; box-shadow: 0 2px 10px rgba(184,134,11,0.3); }
+.nav-cta:hover { background: var(--gold-mid) !important; transform: translateY(-1px); box-shadow: 0 4px 16px rgba(184,134,11,0.4) !important; }
+.nav-portal { background: transparent; color: var(--gray-lt) !important; border: 1.5px solid var(--border); border-radius: 50px; padding: 0 0.9rem !important; height: 34px !important; line-height: 32px !important; margin: auto 0 auto 0.5rem; font-size: 0.72rem !important; font-weight: 600 !important; text-decoration: none; display: inline-block; text-transform: uppercase; letter-spacing: 0.5px; white-space: nowrap; border-bottom: 1.5px solid var(--border) !important; transition: border-color 0.2s, color 0.2s !important; }
+.nav-portal:hover { border-color: var(--gold) !important; color: var(--gold) !important; }
+.nav-links > li { position: relative; }
+.nav-dropdown { position: absolute; top: calc(100% + 3px); left: 50%; transform: translateX(-50%) translateY(-8px); min-width: 225px; background: var(--white); border-top: 2px solid var(--gold); border-radius: 0 0 12px 12px; box-shadow: 0 8px 32px rgba(0,0,0,0.12); list-style: none; padding: 0.4rem 0; opacity: 0; visibility: hidden; transition: opacity 0.2s, transform 0.2s, visibility 0.2s; z-index: 2000; }
+.nav-links > li:hover > .nav-dropdown { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); }
+.nav-dropdown li { margin: 0; }
+.nav-dropdown a { height: auto !important; line-height: 1.4 !important; padding: 0.55rem 1.2rem !important; font-size: 0.77rem !important; font-weight: 500 !important; color: var(--text-dark) !important; border-bottom: none !important; margin-bottom: 0 !important; letter-spacing: 0.2px !important; text-transform: none !important; }
+.nav-dropdown a:hover { background: var(--gold-pale) !important; color: var(--gold) !important; }
+.dd-div { height: 1px; background: var(--border); margin: 0.3rem 0; }
+.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 6px; border: none; background: none; }
+.hamburger span { display: block; width: 24px; height: 2px; background: var(--black); border-radius: 2px; transition: all 0.3s; }
+.hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+.hamburger.open span:nth-child(2) { opacity: 0; }
+.hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+.mobile-menu { display: none; position: fixed; top: 80px; left: 0; right: 0; background: var(--white); border-bottom: 3px solid var(--gold); box-shadow: 0 8px 32px rgba(0,0,0,0.12); z-index: 999; padding: 1.5rem 2rem; flex-direction: column; gap: 0; }
+.mobile-menu.open { display: flex; }
+.mobile-menu a { display: block; padding: 1rem 0; font-size: 1rem; font-weight: 600; color: var(--text-dark); text-decoration: none; text-transform: uppercase; letter-spacing: 1px; border-bottom: 1px solid var(--border); transition: color 0.2s; }
+.mobile-menu a:last-child { border-bottom: none; }
+.mobile-menu a:hover { color: var(--gold); }
+.mobile-menu .m-cta { margin-top: 1rem; background: var(--gold); color: var(--white); text-align: center; border-radius: 50px; padding: 0.85rem 2rem; border-bottom: none !important; }
+
+/* ─── HERO ─── */
+.book-hero {
+  background: linear-gradient(150deg, #0a0d14 0%, #0d1a30 50%, #0a0d14 100%);
+  padding: 110px 2rem 90px;
+  position: relative; overflow: hidden;
+  min-height: 85vh; display: flex; align-items: center;
+}
+.book-hero::before {
+  content: '';
+  position: absolute; inset: 0; opacity: 0.4;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='rgba(184,134,11,0.07)' stroke-width='1'%3E%3Cpath d='M0 30h60M30 0v60'/%3E%3C/g%3E%3C/svg%3E");
+}
+.book-hero-inner { max-width: 1280px; margin: 0 auto; position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; width: 100%; }
+.book-hero-text {}
+.hero-eyebrow { display: inline-flex; align-items: center; gap: 10px; background: rgba(184,134,11,0.12); border: 1px solid rgba(184,134,11,0.3); color: rgba(212,168,48,0.9); font-size: 0.72rem; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; padding: 7px 20px; border-radius: 50px; margin-bottom: 1.75rem; }
+.hero-eyebrow::before { content: ''; width: 6px; height: 6px; background: var(--gold); border-radius: 50%; flex-shrink: 0; }
+.book-hero h1 { font-size: clamp(2.4rem, 4.5vw, 3.8rem); font-weight: 800; color: var(--white); line-height: 1.08; margin-bottom: 0.6rem; letter-spacing: -1.5px; }
+.book-hero h1 em { color: var(--gold-light); font-style: normal; }
+.book-subtitle { font-size: clamp(1rem, 1.6vw, 1.18rem); color: rgba(212,168,48,0.75); font-style: italic; margin-bottom: 1.5rem; line-height: 1.5; }
+.book-author { font-size: 0.88rem; color: rgba(255,255,255,0.65); margin-bottom: 2rem; letter-spacing: 0.3px; }
+.book-launch-badge { display: inline-flex; align-items: center; gap: 10px; background: rgba(27,46,89,0.5); border: 1px solid rgba(119,141,169,0.3); color: rgba(255,255,255,0.75); font-size: 0.78rem; font-weight: 600; padding: 8px 20px; border-radius: 50px; margin-bottom: 2.25rem; }
+.book-launch-badge span { background: var(--gold); color: var(--black); padding: 2px 10px; border-radius: 50px; font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; }
+.book-hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 2.5rem; }
+.btn { display: inline-block; padding: 15px 38px; border-radius: 50px; font-weight: 700; font-size: 0.92rem; text-decoration: none; transition: all 0.25s ease; letter-spacing: 0.3px; cursor: pointer; }
+.btn-gold { background: var(--gold); color: var(--white); border: 2px solid var(--gold); }
+.btn-gold:hover { background: var(--gold-mid); border-color: var(--gold-mid); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(184,134,11,0.4); }
+.btn-ghost { background: transparent; color: rgba(255,255,255,0.85); border: 2px solid rgba(255,255,255,0.25); }
+.btn-ghost:hover { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.5); }
+.btn-outline { background: transparent; color: var(--gold); border: 2px solid var(--gold); }
+.btn-outline:hover { background: var(--gold-pale); }
+.btn-navy { background: var(--navy); color: var(--white); border: 2px solid var(--navy); }
+.btn-navy:hover { background: var(--navy-mid); border-color: var(--navy-mid); transform: translateY(-2px); }
+.book-hero-formats { display: flex; gap: 10px; flex-wrap: wrap; }
+.format-pill { display: inline-flex; align-items: center; gap: 7px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14); color: rgba(255,255,255,0.65); font-size: 0.75rem; font-weight: 600; padding: 6px 16px; border-radius: 50px; }
+.book-cover-frame { display: flex; justify-content: center; align-items: center; }
+.book-cover-visual {
+  width: 300px; height: 420px;
+  background: linear-gradient(145deg, #0d1a30 0%, #1a3060 40%, #0d1a30 100%);
+  border-radius: 8px;
+  box-shadow: 12px 12px 40px rgba(0,0,0,0.6), -4px -4px 20px rgba(184,134,11,0.12), inset 0 0 60px rgba(184,134,11,0.05);
+  border: 1px solid rgba(184,134,11,0.25);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 2.5rem 2rem; text-align: center; position: relative; overflow: hidden;
+}
+.book-cover-visual::before {
+  content: '';
+  position: absolute; left: 0; top: 0; bottom: 0; width: 14px;
+  background: linear-gradient(to right, rgba(0,0,0,0.5), transparent);
+  border-right: 2px solid rgba(184,134,11,0.3);
+}
+.book-cover-visual::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 50% 60%, rgba(184,134,11,0.08) 0%, transparent 70%);
+}
+.cover-alchemy-icon { font-size: 2.8rem; margin-bottom: 1.2rem; position: relative; z-index: 1; }
+.cover-title-text { font-size: 1.3rem; font-weight: 800; color: var(--gold-light); letter-spacing: -0.5px; line-height: 1.15; margin-bottom: 0.5rem; position: relative; z-index: 1; }
+.cover-subtitle-text { font-size: 0.65rem; color: rgba(212,168,48,0.7); letter-spacing: 1.5px; text-transform: uppercase; line-height: 1.6; margin-bottom: 1.8rem; position: relative; z-index: 1; }
+.cover-divider { width: 40px; height: 2px; background: var(--gold); margin: 0 auto 1.4rem; position: relative; z-index: 1; }
+.cover-author-text { font-size: 0.72rem; color: rgba(255,255,255,0.6); letter-spacing: 1px; text-transform: uppercase; position: relative; z-index: 1; }
+
+/* ─── SECTIONS ─── */
+.section { padding: 96px 2rem; }
+.section.alt { background: var(--cream); }
+.section.dark { background: var(--black); color: var(--white); }
+.section.navy { background: var(--navy); color: var(--white); }
+.container { max-width: 1280px; margin: 0 auto; }
+.section-label { display: inline-block; font-size: 0.68rem; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--gold); margin-bottom: 0.6rem; }
+.section-title { font-size: clamp(1.8rem, 3.2vw, 2.6rem); font-weight: 800; color: var(--text-dark); line-height: 1.18; margin-bottom: 0.75rem; letter-spacing: -0.5px; }
+.section-title em { color: var(--gold); font-style: normal; }
+.section.dark .section-title, .section.navy .section-title { color: var(--white); }
+.divider { width: 48px; height: 4px; background: var(--gold); border-radius: 2px; margin: 0.75rem 0 1.5rem; }
+.lead { font-size: 1.05rem; color: var(--gray); max-width: 660px; line-height: 1.85; }
+
+/* ─── ABOUT BOOK ─── */
+.book-about-grid { display: grid; grid-template-columns: 3fr 2fr; gap: 4rem; align-items: start; margin-top: 2.5rem; }
+.book-about-text p { font-size: 0.98rem; color: var(--text-mid); line-height: 1.9; margin-bottom: 1.1rem; }
+.book-spec-card { background: var(--white); border-radius: 18px; padding: 2rem; border: 1px solid var(--border); box-shadow: 0 4px 20px rgba(0,0,0,0.07); }
+.book-spec-card h4 { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: var(--gold); margin-bottom: 1.2rem; }
+.spec-row { display: flex; justify-content: space-between; align-items: flex-start; padding: 0.6rem 0; border-bottom: 1px solid var(--border); font-size: 0.84rem; gap: 1rem; }
+.spec-row:last-child { border-bottom: none; }
+.spec-label { color: var(--gray); font-weight: 500; flex-shrink: 0; }
+.spec-val { color: var(--text-dark); font-weight: 600; text-align: right; }
+
+/* ─── ALTITUDE STACK ─── */
+.stack-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 0; margin-top: 3rem; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,0.12); }
+.stack-tier { padding: 1.5rem 1rem; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 0.6rem; transition: transform 0.2s; }
+.stack-tier:hover { transform: translateY(-4px); z-index: 1; }
+.stack-num { font-size: 0.6rem; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; opacity: 0.6; }
+.stack-icon { font-size: 1.8rem; }
+.stack-label { font-size: 0.72rem; font-weight: 700; color: var(--white); line-height: 1.3; }
+.t1 { background: linear-gradient(180deg, #1a3a1a, #1f4a1f); }
+.t2 { background: linear-gradient(180deg, #1a2a3a, #1f3550); }
+.t3 { background: linear-gradient(180deg, #2a1a3a, #38215a); }
+.t4 { background: linear-gradient(180deg, #3a2a0a, #5a4010); }
+.t5 { background: linear-gradient(180deg, #2a1a1a, #4a2525); }
+.t6 { background: linear-gradient(180deg, #0a1a2a, #0e2440); }
+.t7 { background: linear-gradient(180deg, #1a0a0a, #2d1515); }
+.stack-desc { font-size: 0.65rem; color: rgba(255,255,255,0.65); line-height: 1.4; }
+
+/* ─── ORDER / PRE-ORDER ─── */
+.order-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.75rem; margin-top: 3rem; }
+.order-card { background: var(--white); border-radius: 18px; overflow: hidden; box-shadow: 0 5px 24px rgba(0,0,0,0.09); border: 1px solid var(--border); transition: transform 0.2s, box-shadow 0.2s; }
+.order-card:hover { transform: translateY(-4px); box-shadow: 0 12px 36px rgba(184,134,11,0.15); }
+.order-card-head { padding: 1.75rem 2rem 1.5rem; }
+.order-card-head.gold-h { background: linear-gradient(135deg, #1a1200, #2d2200); }
+.order-card-head.navy-h { background: linear-gradient(135deg, #0e1e3e, var(--navy)); }
+.order-card-head.dark-h { background: linear-gradient(135deg, #111, #1e1e1e); }
+.format-tag { font-size: 0.65rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; padding: 3px 12px; border-radius: 50px; display: inline-block; margin-bottom: 0.9rem; }
+.ft-pb { background: rgba(184,134,11,0.2); color: var(--gold-light); border: 1px solid rgba(184,134,11,0.3); }
+.ft-hc { background: rgba(119,141,169,0.15); color: #a8c8e8; border: 1px solid rgba(119,141,169,0.3); }
+.ft-eb { background: rgba(255,255,255,0.1); color: rgba(255,255,255,0.75); border: 1px solid rgba(255,255,255,0.2); }
+.order-card-head h3 { font-size: 1.1rem; font-weight: 800; color: var(--white); margin-bottom: 0.4rem; }
+.order-price { font-size: 2rem; font-weight: 800; color: var(--gold-light); }
+.order-isbn { font-size: 0.7rem; color: rgba(255,255,255,0.4); margin-top: 0.3rem; }
+.order-card-body { padding: 1.75rem 2rem 2rem; }
+.order-detail { font-size: 0.84rem; color: var(--text-mid); margin-bottom: 0.5rem; }
+.order-cta { display: block; text-align: center; padding: 12px 24px; border-radius: 50px; font-size: 0.84rem; font-weight: 700; text-decoration: none; transition: all 0.2s; margin-top: 1.25rem; }
+.order-cta-gold { background: var(--gold); color: var(--white); }
+.order-cta-gold:hover { background: var(--gold-mid); transform: translateY(-1px); }
+.order-cta-outline { border: 2px solid var(--gold); color: var(--gold); background: transparent; }
+.order-cta-outline:hover { background: var(--gold-pale); }
+
+/* ─── TAKEAWAYS ─── */
+.takeaways-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin-top: 2.5rem; }
+.takeaway-card { background: var(--white); border-radius: 16px; padding: 1.75rem 2rem; border-left: 4px solid var(--gold); box-shadow: 0 3px 16px rgba(0,0,0,0.07); }
+.takeaway-card h4 { font-size: 1rem; font-weight: 700; color: var(--text-dark); margin-bottom: 0.5rem; }
+.takeaway-card p { font-size: 0.88rem; color: var(--gray); line-height: 1.7; }
+
+/* ─── TESTIMONIALS ─── */
+.testimonial-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.75rem; margin-top: 2.5rem; }
+.testimonial-card { background: var(--white); border-radius: 16px; padding: 2rem 2.25rem; box-shadow: 0 4px 20px rgba(0,0,0,0.07); border: 1px solid var(--border); position: relative; }
+.testimonial-card::before { content: '\201C'; position: absolute; top: 1rem; left: 1.5rem; font-size: 4rem; color: var(--gold); opacity: 0.15; line-height: 1; font-family: Georgia, serif; }
+.testimonial-text { font-size: 0.95rem; color: var(--text-mid); line-height: 1.8; font-style: italic; margin-bottom: 1.25rem; padding-top: 0.5rem; }
+.testimonial-author { font-size: 0.82rem; font-weight: 700; color: var(--text-dark); }
+.testimonial-role { font-size: 0.75rem; color: var(--gray-lt); margin-top: 0.15rem; }
+.testimonial-submit { background: var(--cream); border-radius: 18px; padding: 2.5rem; margin-top: 2.5rem; border: 1px solid var(--border); text-align: center; }
+.testimonial-submit h3 { font-size: 1.3rem; font-weight: 800; color: var(--text-dark); margin-bottom: 0.5rem; }
+.testimonial-submit p { font-size: 0.9rem; color: var(--gray); margin-bottom: 1.5rem; }
+
+/* ─── FORM ─── */
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+.form-group { display: flex; flex-direction: column; gap: 0.4rem; }
+.form-group.full { grid-column: 1 / -1; }
+.form-group label { font-size: 0.78rem; font-weight: 600; color: var(--text-dark); text-transform: uppercase; letter-spacing: 0.8px; }
+.form-group input, .form-group textarea, .form-group select { padding: 0.75rem 1rem; border: 1.5px solid var(--border); border-radius: 10px; font-size: 0.9rem; color: var(--text-dark); background: var(--white); font-family: inherit; transition: border-color 0.2s; outline: none; }
+.form-group input:focus, .form-group textarea:focus, .form-group select:focus { border-color: var(--gold); }
+.form-group textarea { resize: vertical; min-height: 120px; }
+.form-submit { display: inline-block; padding: 14px 36px; background: var(--gold); color: var(--white); border: none; border-radius: 50px; font-size: 0.92rem; font-weight: 700; cursor: pointer; transition: all 0.2s; letter-spacing: 0.3px; margin-top: 0.5rem; }
+.form-submit:hover { background: var(--gold-mid); transform: translateY(-1px); box-shadow: 0 6px 20px rgba(184,134,11,0.35); }
+
+/* ─── NEWS / OP-EDS ─── */
+.news-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.75rem; margin-top: 2.5rem; }
+.news-card { background: var(--white); border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.07); border: 1px solid var(--border); transition: transform 0.2s, box-shadow 0.2s; }
+.news-card:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(184,134,11,0.12); }
+.news-card-top { padding: 1.5rem 1.75rem 1.25rem; border-bottom: 1px solid var(--border); }
+.news-tag { font-size: 0.63rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; padding: 3px 12px; border-radius: 50px; display: inline-block; margin-bottom: 0.75rem; }
+.nt-oped { background: rgba(184,134,11,0.12); color: var(--gold); border: 1px solid rgba(184,134,11,0.25); }
+.nt-news { background: rgba(27,46,89,0.08); color: var(--navy-mid); border: 1px solid rgba(27,46,89,0.15); }
+.nt-announce { background: rgba(46,125,50,0.1); color: #2e7d32; border: 1px solid rgba(46,125,50,0.2); }
+.nt-award { background: rgba(144,0,0,0.08); color: #900; border: 1px solid rgba(144,0,0,0.15); }
+.news-card-top h3 { font-size: 1rem; font-weight: 700; color: var(--text-dark); line-height: 1.4; margin-bottom: 0.4rem; }
+.news-date { font-size: 0.74rem; color: var(--gray-lt); }
+.news-card-body { padding: 1.25rem 1.75rem 1.5rem; }
+.news-card-body p { font-size: 0.84rem; color: var(--text-mid); line-height: 1.7; margin-bottom: 1rem; }
+.news-read-more { font-size: 0.8rem; font-weight: 700; color: var(--gold); text-decoration: none; letter-spacing: 0.3px; }
+.news-read-more:hover { text-decoration: underline; }
+.news-submit-row { margin-top: 3rem; padding: 2rem; background: var(--cream); border-radius: 14px; border: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+
+/* ─── SPEAKING ─── */
+.speaking-grid { display: grid; grid-template-columns: 3fr 2fr; gap: 3.5rem; align-items: start; margin-top: 2.5rem; }
+.speaking-features { display: flex; flex-direction: column; gap: 1.1rem; }
+.speak-feat { background: var(--white); border-radius: 14px; padding: 1.4rem 1.75rem; border-left: 4px solid var(--navy); box-shadow: 0 2px 12px rgba(0,0,0,0.05); }
+.speak-feat h4 { font-size: 0.95rem; font-weight: 700; color: var(--text-dark); margin-bottom: 0.3rem; }
+.speak-feat p { font-size: 0.83rem; color: var(--gray); line-height: 1.65; }
+
+/* ─── MEDIA KIT ─── */
+.media-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin-top: 2.5rem; }
+.media-card { background: var(--white); border-radius: 14px; padding: 1.5rem; border: 1px solid var(--border); text-align: center; box-shadow: 0 2px 12px rgba(0,0,0,0.05); transition: transform 0.2s, box-shadow 0.2s; }
+.media-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(184,134,11,0.1); }
+.media-icon { font-size: 2.2rem; margin-bottom: 0.75rem; }
+.media-card h4 { font-size: 0.88rem; font-weight: 700; color: var(--text-dark); margin-bottom: 0.4rem; }
+.media-card p { font-size: 0.78rem; color: var(--gray); line-height: 1.55; margin-bottom: 1rem; }
+.media-link { font-size: 0.78rem; font-weight: 700; color: var(--gold); text-decoration: none; }
+.media-link:hover { text-decoration: underline; }
+
+/* ─── CTA STRIP ─── */
+.cta-strip { background: linear-gradient(135deg, var(--black) 0%, #1a1200 50%, var(--black) 100%); padding: 80px 2rem; text-align: center; }
+.cta-strip h2 { font-size: clamp(1.8rem, 3vw, 2.6rem); font-weight: 800; color: var(--white); margin-bottom: 0.75rem; letter-spacing: -0.5px; }
+.cta-strip h2 em { color: var(--gold-light); font-style: normal; }
+.cta-strip p { font-size: 1.05rem; color: rgba(255,255,255,0.65); max-width: 580px; margin: 0 auto 2.5rem; line-height: 1.8; }
+.cta-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+
+/* ─── FOOTER ─── */
+footer { background: var(--black); color: rgba(255,255,255,0.65); padding: 60px 2rem 32px; }
+.footer-inner { max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr; gap: 3rem; padding-bottom: 3rem; border-bottom: 1px solid rgba(255,255,255,0.08); }
+.footer-brand .f-logo { height: 44px; width: auto; margin-bottom: 1.1rem; filter: brightness(0) invert(1); opacity: 0.85; }
+.footer-brand p { font-size: 0.82rem; line-height: 1.75; max-width: 300px; }
+.footer-brand .f-note { font-size: 0.72rem; color: rgba(255,255,255,0.35); margin-top: 0.75rem; line-height: 1.65; }
+.footer-col h5 { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: var(--gold); margin-bottom: 1.1rem; }
+.footer-col a { display: block; font-size: 0.82rem; color: rgba(255,255,255,0.5); text-decoration: none; margin-bottom: 0.6rem; transition: color 0.2s; }
+.footer-col a:hover { color: var(--gold-light); }
+.footer-bottom { max-width: 1280px; margin: 0 auto; padding-top: 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+.footer-copy { font-size: 0.74rem; color: rgba(255,255,255,0.3); line-height: 1.7; }
+
+/* ─── FADE ANIMATION ─── */
+.fade-up { opacity: 0; transform: translateY(28px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.fade-up.visible { opacity: 1; transform: translateY(0); }
+.delay-2 { transition-delay: 0.15s; }
+.delay-3 { transition-delay: 0.3s; }
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 1024px) {
+  .nav-links { display: none; }
+  .nav-portal { display: none !important; }
+  .hamburger { display: flex; }
+  .book-hero-inner { grid-template-columns: 1fr; gap: 3rem; }
+  .book-cover-frame { order: -1; }
+  .book-cover-visual { width: 220px; height: 310px; }
+  .stack-grid { grid-template-columns: repeat(4, 1fr); }
+  .order-grid { grid-template-columns: 1fr 1fr; }
+  .news-grid { grid-template-columns: 1fr 1fr; }
+  .media-grid { grid-template-columns: 1fr 1fr; }
+  .book-about-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .speaking-grid { grid-template-columns: 1fr; gap: 2rem; }
+}
+@media (max-width: 768px) {
+  .book-hero { padding: 80px 1.25rem 70px; min-height: auto; }
+  .section { padding: 64px 1.25rem; }
+  .stack-grid { grid-template-columns: repeat(4, 1fr); }
+  .order-grid { grid-template-columns: 1fr; }
+  .takeaways-grid { grid-template-columns: 1fr; }
+  .testimonial-grid { grid-template-columns: 1fr; }
+  .news-grid { grid-template-columns: 1fr; }
+  .media-grid { grid-template-columns: 1fr 1fr; }
+  .form-grid { grid-template-columns: 1fr; }
+  .news-submit-row { flex-direction: column; align-items: flex-start; gap: 1rem; }
+  .footer-inner { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  .footer-brand { grid-column: 1 / -1; }
+}
+@media (max-width: 480px) {
+  .stack-grid { grid-template-columns: repeat(3, 1fr); }
+  .footer-inner { grid-template-columns: 1fr; }
+  .media-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- ─── NAV ─── -->
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="logo_nav.png" alt="New England Gynecology Plus PLLC">
+      <div class="nav-logo-sub">Plus PLLC<br>Consulting &amp; Care Delivery</div>
+    </a>
+    <ul class="nav-links">
+      <li>
+        <a href="services.html">Services</a>
+        <ul class="nav-dropdown">
+          <li><a href="services.html">Services Overview</a></li>
+          <li class="dd-div"></li>
+          <li><a href="consulting.html">Consulting &amp; Advisory</a></li>
+          <li><a href="care-delivery.html#service-lines">OBGYN &amp; Women's Health</a></li>
+          <li><a href="care-delivery.html#service-lines">Primary Care</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="consulting.html">Consulting</a>
+        <ul class="nav-dropdown">
+          <li><a href="consulting.html">Consulting Overview</a></li>
+          <li class="dd-div"></li>
+          <li><a href="consulting.html#convergence">Integration Advantage</a></li>
+          <li><a href="consulting.html#capabilities">Capabilities</a></li>
+          <li><a href="consulting.html#drug-development">Drug Development</a></li>
+          <li><a href="consulting.html#device-development">Device Development</a></li>
+          <li><a href="consulting.html#clients">Client Sectors</a></li>
+          <li><a href="consulting.html#engagements">Engagement Models</a></li>
+          <li><a href="consulting.html#rates">Rates &amp; Terms</a></li>
+          <li><a href="consulting.html#speaking">Speaking &amp; Education</a></li>
+          <li class="dd-div"></li>
+          <li><a href="https://github.com/jbelottemd-art/BRCAI" target="_blank" rel="noopener">BRCAI Research Portal</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="care-delivery.html">Care Delivery</a>
+        <ul class="nav-dropdown">
+          <li><a href="care-delivery.html">Care Delivery Overview</a></li>
+          <li class="dd-div"></li>
+          <li><a href="care-delivery.html#service-lines">OBGYN &amp; Women's Health</a></li>
+          <li><a href="care-delivery.html#service-lines">Primary Care</a></li>
+          <li><a href="care-delivery.html#philosophy">Clinical Philosophy</a></li>
+          <li><a href="care-delivery.html#notify">Interest Registration</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="team.html">Leadership</a>
+        <ul class="nav-dropdown">
+          <li><a href="team.html">Team Overview</a></li>
+          <li class="dd-div"></li>
+          <li><a href="team.html#belotte">Dr. Jimmy Belotte</a></li>
+          <li><a href="team.html#alexis">Dr. Mitchell Alexis</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="book.html" class="active">The Book</a>
+        <ul class="nav-dropdown">
+          <li><a href="book.html">Book Overview</a></li>
+          <li class="dd-div"></li>
+          <li><a href="book.html#order">Order / Pre-Order</a></li>
+          <li><a href="book.html#about-book">About the Book</a></li>
+          <li><a href="book.html#altitude-stack">Strategic Altitude Stack</a></li>
+          <li><a href="book.html#testimonials">Endorsements</a></li>
+          <li><a href="book.html#news">News &amp; Op-Eds</a></li>
+          <li><a href="book.html#speaking">Speaking &amp; Author Events</a></li>
+          <li><a href="book.html#media">Media Kit</a></li>
+          <li><a href="book.html#contact-book">Contact the Author</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#about-book">About</a>
+        <ul class="nav-dropdown">
+          <li><a href="index.html#about">Company Overview</a></li>
+          <li class="dd-div"></li>
+          <li><a href="index.html#segments">Our Segments</a></li>
+          <li><a href="index.html#values">Mission &amp; Values</a></li>
+          <li><a href="news.html">News &amp; Updates</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </li>
+      <li><a href="consulting.html#contact" class="nav-cta">Engage Now</a></li>
+    </ul>
+    <a href="portal.html" class="nav-portal">Employee Portal</a>
+    <button class="hamburger" id="ham" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mob">
+  <a href="services.html">Services</a>
+  <a href="consulting.html">Consulting</a>
+  <a href="care-delivery.html">Care Delivery</a>
+  <a href="team.html">Leadership</a>
+  <a href="book.html" style="color:var(--gold)">The Book</a>
+  <a href="news.html">News</a>
+  <a href="consulting.html#contact" class="m-cta">Engage Now</a>
+  <a href="portal.html" style="font-size:0.85rem;color:var(--gold);font-weight:700;">Employee Portal</a>
+</div>
+
+<!-- ─── HERO ─── -->
+<section class="book-hero">
+  <div class="book-hero-inner">
+    <div class="book-hero-text fade-up">
+      <div class="hero-eyebrow">New Book by Dr. Jimmy Belotte</div>
+      <h1>The Alchemy<br>of <em>Agency</em></h1>
+      <p class="book-subtitle">How Drug Development Really Happens —<br>From Molecule to Metaphysics</p>
+      <p class="book-author">Jimmy Belotte, MD, PhD, MBA, FACOG</p>
+      <div class="book-launch-badge">
+        <span>Publishing</span>
+        January 27, 2027 &nbsp;·&nbsp; New England Gynecology Plus PLLC
+      </div>
+      <div class="book-hero-ctas">
+        <a href="#order" class="btn btn-gold">Pre-Order Now</a>
+        <a href="#about-book" class="btn btn-ghost">About the Book</a>
+      </div>
+      <div class="book-hero-formats">
+        <div class="format-pill">📖 Paperback · $24.99</div>
+        <div class="format-pill">📗 Hardcover · $34.99</div>
+        <div class="format-pill">📱 E-Book · $9.99</div>
+        <div class="format-pill">🎧 Audiobook · Spring 2027</div>
+      </div>
+    </div>
+    <div class="book-cover-frame fade-up delay-2">
+      <div class="book-cover-visual">
+        <div class="cover-alchemy-icon">⚗️</div>
+        <div class="cover-title-text">The Alchemy<br>of Agency</div>
+        <div class="cover-subtitle-text">How Drug Development Really Happens<br>From Molecule to Metaphysics</div>
+        <div class="cover-divider"></div>
+        <div class="cover-author-text">Jimmy Belotte<br>MD · PhD · MBA · FACOG</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── ABOUT THE BOOK ─── -->
+<section class="section" id="about-book">
+  <div class="container">
+    <span class="section-label">About the Book</span>
+    <h2 class="section-title">A Compass for the <em>Labyrinth</em></h2>
+    <div class="divider"></div>
+    <div class="book-about-grid">
+      <div class="book-about-text fade-up">
+        <p>Drug development has never been more capable — or more fragile. Science now edits genes, transplants pig kidneys into living patients, and decodes neural signals. Yet the global R&amp;D pipeline shrank at the start of 2026 for the first time in roughly thirty years, to 22,940 drugs in development. Published estimates of the capitalized cost of one new medicine run from about $1.1 billion to $2.6 billion. Only about half of Phase I programs advance to Phase II.</p>
+        <p>The forces that decide a medicine's fate now sit far above the laboratory bench. Medicare began paying government-negotiated prices on January 1, 2026. The BIOSECURE Act, signed in December 2025, turned supply-chain geopolitics into federal procurement law. FDA's Project Optimus rewrote how oncology doses are chosen. A program can succeed scientifically and still fail at the regulator, the payer, the board, or the border.</p>
+        <p><strong>Most leaders see only the layer they were trained in.</strong> <em>The Alchemy of Agency</em> teaches them to see all of them at once. It introduces two linked analytical tools — the Strategic Altitude Stack and the Stakeholder Lens — that together turn a sprawling, siloed field into a single navigable system.</p>
+        <p>Drawing on 25 real case studies — from Aduhelm to Neuralink, from Moderna's governance to the Purdue plea — and informed by research with Brandeis professors on relational coordination theory, the book offers practitioners a framework they can apply to their own programs on Monday morning.</p>
+        <p><em>"Drug development fails less often for lack of science than for lack of altitude."</em></p>
+      </div>
+      <div class="fade-up delay-2">
+        <div class="book-spec-card">
+          <h4>Book Specifications</h4>
+          <div class="spec-row"><span class="spec-label">Publication</span><span class="spec-val">January 27, 2027</span></div>
+          <div class="spec-row"><span class="spec-label">Publisher</span><span class="spec-val">New England Gynecology Plus PLLC</span></div>
+          <div class="spec-row"><span class="spec-label">Length</span><span class="spec-val">~47,800 words · 330 pages</span></div>
+          <div class="spec-row"><span class="spec-label">Structure</span><span class="spec-val">5 Parts · 14 Chapters</span></div>
+          <div class="spec-row"><span class="spec-label">Case Studies</span><span class="spec-val">25 (17 lettered, 6 brief, 2 composite)</span></div>
+          <div class="spec-row"><span class="spec-label">Figures</span><span class="spec-val">11 BW line-art figures</span></div>
+          <div class="spec-row"><span class="spec-label">Manuscript</span><span class="spec-val">Complete · Rev 9.2, Nov 2026</span></div>
+          <div class="spec-row"><span class="spec-label">Formats</span><span class="spec-val">Paperback · Hardcover · E-Book</span></div>
+          <div class="spec-row"><span class="spec-label">Distribution</span><span class="spec-val">Amazon KDP · IngramSpark</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── KEY TAKEAWAYS ─── -->
+<section class="section alt">
+  <div class="container">
+    <span class="section-label">What You'll Learn</span>
+    <h2 class="section-title">Four <em>Navigational Tools</em> for Leaders</h2>
+    <div class="divider"></div>
+    <div class="takeaways-grid">
+      <div class="takeaway-card fade-up">
+        <h4>Diagnose the Altitude Before the Answer</h4>
+        <p>Executives learn to ask at which tier a problem is really being decided, and to spot when a lower-tier success (a positive trial) will collide with a higher-tier constraint (coverage, price, supply).</p>
+      </div>
+      <div class="takeaway-card fade-up delay-2">
+        <h4>Design Evidence for Every Judge at Once</h4>
+        <p>Comparator choice, dose optimization, and endpoints are commercial and regulatory decisions made in Phase I–II. The PCSK9, BTK, and lecanemab cases show the cost of learning that late.</p>
+      </div>
+      <div class="takeaway-card fade-up">
+        <h4>Treat Policy and Geopolitics as Development Parameters</h4>
+        <p>Medicare's negotiation clock, BIOSECURE's procurement rules, and generic-drug shortages now belong in the development plan — not in a separate government-affairs function.</p>
+      </div>
+      <div class="takeaway-card fade-up delay-2">
+        <h4>Ethics Is Infrastructure, Not Ornament</h4>
+        <p>From Nuremberg to the Purdue plea, the book shows how culture beats compliance — and gives leaders three questions to test whether their institutions reward what they claim to value.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── ALTITUDE STACK ─── -->
+<section class="section dark" id="altitude-stack">
+  <div class="container">
+    <span class="section-label">The Core Framework</span>
+    <h2 class="section-title">The Strategic <em>Altitude Stack</em></h2>
+    <div class="divider"></div>
+    <p class="lead" style="color:rgba(255,255,255,0.65);">A seven-tier model that follows a therapeutic program from biology to civilization. Constraints propagate up and down the Stack — a payer statute can reshape a Phase II design and a supply-chain shock can reshape a board's portfolio.</p>
+    <div class="stack-grid fade-up" style="margin-top:3rem;">
+      <div class="stack-tier t1">
+        <div class="stack-num">Tier 1</div>
+        <div class="stack-icon">🧬</div>
+        <div class="stack-label">Biology</div>
+        <div class="stack-desc">Mechanism, target, molecule</div>
+      </div>
+      <div class="stack-tier t2">
+        <div class="stack-num">Tier 2</div>
+        <div class="stack-icon">🏥</div>
+        <div class="stack-label">Clinical</div>
+        <div class="stack-desc">Trial design, endpoints, dose</div>
+      </div>
+      <div class="stack-tier t3">
+        <div class="stack-num">Tier 3</div>
+        <div class="stack-icon">📋</div>
+        <div class="stack-label">Regulatory</div>
+        <div class="stack-desc">FDA, EMA, CMS pathways</div>
+      </div>
+      <div class="stack-tier t4">
+        <div class="stack-num">Tier 4</div>
+        <div class="stack-icon">💰</div>
+        <div class="stack-label">Reimbursement</div>
+        <div class="stack-desc">Payer, pricing, HTA</div>
+      </div>
+      <div class="stack-tier t5">
+        <div class="stack-num">Tier 5</div>
+        <div class="stack-icon">🏢</div>
+        <div class="stack-label">Enterprise</div>
+        <div class="stack-desc">Governance, capital, boards</div>
+      </div>
+      <div class="stack-tier t6">
+        <div class="stack-num">Tier 6</div>
+        <div class="stack-icon">🌐</div>
+        <div class="stack-label">Geopolitical</div>
+        <div class="stack-desc">Supply chain, BIOSECURE</div>
+      </div>
+      <div class="stack-tier t7">
+        <div class="stack-num">Tier 7</div>
+        <div class="stack-icon">⚖️</div>
+        <div class="stack-label">Societal</div>
+        <div class="stack-desc">Ethics, meaning, legacy</div>
+      </div>
+    </div>
+    <p style="font-size:0.82rem;color:rgba(255,255,255,0.4);margin-top:1.5rem;text-align:center;">Figure 0.1 from <em>The Alchemy of Agency</em> — the Strategic Altitude Stack</p>
+  </div>
+</section>
+
+<!-- ─── ORDER / PRE-ORDER ─── -->
+<section class="section alt" id="order">
+  <div class="container">
+    <span class="section-label">Get the Book</span>
+    <h2 class="section-title">Order or <em>Pre-Order</em></h2>
+    <div class="divider"></div>
+    <p class="lead">Available January 27, 2027 on Amazon and IngramSpark. Bulk orders for teams, courses, and events available directly from the author.</p>
+    <div class="order-grid">
+      <div class="order-card fade-up">
+        <div class="order-card-head gold-h">
+          <div class="format-tag ft-pb">Trade Paperback</div>
+          <h3>Print Edition</h3>
+          <div class="order-price">$24.99</div>
+          <div class="order-isbn">ISBN 979-8-9830624-0-5 · 5.5 × 8.5 in. · 330 pages</div>
+        </div>
+        <div class="order-card-body">
+          <p class="order-detail">Priced for course adoption and team packs. Available on Amazon and through any bookstore or library via IngramSpark at a 55% trade discount with returns.</p>
+          <a href="mailto:consulting@negplushealth.com?subject=Pre-Order%20Inquiry%20%E2%80%94%20The%20Alchemy%20of%20Agency%20(Paperback)&body=I%20would%20like%20to%20pre-order%20the%20paperback%20edition%20of%20The%20Alchemy%20of%20Agency.%0A%0AName%3A%0AOrganization%3A%0AQuantity%3A%0AShipping%20Address%3A" class="order-cta order-cta-gold">Pre-Order Paperback</a>
+        </div>
+      </div>
+      <div class="order-card fade-up delay-2">
+        <div class="order-card-head navy-h">
+          <div class="format-tag ft-hc">Hardcover</div>
+          <h3>Hardcover Edition</h3>
+          <div class="order-price">$34.99</div>
+          <div class="order-isbn">ISBN 979-8-9830624-1-2 · Case laminate</div>
+        </div>
+        <div class="order-card-body">
+          <p class="order-detail">Ideal for boards, executive gifts, and speaking events. Case laminate hardcover, available on Amazon and through IngramSpark distribution.</p>
+          <a href="mailto:consulting@negplushealth.com?subject=Pre-Order%20Inquiry%20%E2%80%94%20The%20Alchemy%20of%20Agency%20(Hardcover)&body=I%20would%20like%20to%20pre-order%20the%20hardcover%20edition%20of%20The%20Alchemy%20of%20Agency.%0A%0AName%3A%0AOrganization%3A%0AQuantity%3A%0AShipping%20Address%3A" class="order-cta order-cta-gold">Pre-Order Hardcover</a>
+        </div>
+      </div>
+      <div class="order-card fade-up delay-3">
+        <div class="order-card-head dark-h">
+          <div class="format-tag ft-eb">E-Book</div>
+          <h3>Digital Edition</h3>
+          <div class="order-price">$9.99</div>
+          <div class="order-isbn">ISBN 979-8-9830624-2-9 · EPUB 3</div>
+        </div>
+        <div class="order-card-body">
+          <p class="order-detail">EPUB 3 format, available on Kindle and major digital platforms. Launch-week promotional pricing may be offered.</p>
+          <a href="mailto:consulting@negplushealth.com?subject=E-Book%20Notification%20%E2%80%94%20The%20Alchemy%20of%20Agency&body=Please%20notify%20me%20when%20the%20e-book%20edition%20of%20The%20Alchemy%20of%20Agency%20is%20available.%0A%0AName%3A%0AEmail%3A" class="order-cta order-cta-outline">Get Notified</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bulk Orders -->
+    <div style="margin-top:3rem;background:var(--white);border-radius:18px;padding:2.5rem 3rem;border:1px solid var(--border);box-shadow:0 4px 20px rgba(0,0,0,0.07);" class="fade-up">
+      <div style="display:grid;grid-template-columns:2fr 1fr;gap:3rem;align-items:center;">
+        <div>
+          <span class="section-label">Bulk &amp; Institutional Orders</span>
+          <h3 style="font-size:1.4rem;font-weight:800;color:var(--text-dark);margin:0.4rem 0 0.75rem;letter-spacing:-0.3px;">Books for Teams, Courses &amp; Events</h3>
+          <p style="font-size:0.9rem;color:var(--gray);line-height:1.8;margin-bottom:0;">Bulk pricing is available for biopharma companies, life-sciences investors, executive MBA programs, clinical-development teams, and conference distributions. Contact the author directly to discuss team packs, the 60-minute Strategic Altitude Stack workshop, or course adoption with the Teaching Guide (Appendix B) and Executive Discussion Prompts (Appendix C).</p>
+        </div>
+        <div style="text-align:center;">
+          <a href="mailto:consulting@negplushealth.com?subject=Bulk%20Order%20Inquiry%20%E2%80%94%20The%20Alchemy%20of%20Agency&body=I%20am%20interested%20in%20a%20bulk%20order%20of%20The%20Alchemy%20of%20Agency.%0A%0AOrganization%3A%0AContact%20Name%3A%0AQuantity%20Needed%3A%0APurpose%20(team%2C%20course%2C%20event)%3A%0APreferred%20Format%3A%0ATimeline%3A" class="btn btn-gold" style="display:inline-block;">Inquire About Bulk Orders</a>
+          <p style="font-size:0.75rem;color:var(--gray-lt);margin-top:0.75rem;">Author-copy pricing available for orders of 10+</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── TESTIMONIALS ─── -->
+<section class="section" id="testimonials">
+  <div class="container">
+    <span class="section-label">Endorsements</span>
+    <h2 class="section-title">What <em>Readers</em> Are Saying</h2>
+    <div class="divider"></div>
+    <p class="lead">Advance endorsements will be shared here as they are confirmed. The manuscript has been reviewed by faculty at Brandeis University, practicing physicians, pharmaceutical executives, and business leaders.</p>
+
+    <!-- Placeholder endorsement cards — to be populated -->
+    <div class="testimonial-grid" style="margin-top:2.5rem;">
+      <div class="testimonial-card fade-up">
+        <p class="testimonial-text">Advance endorsements coming soon. The manuscript has been reviewed by Brandeis professors Jody Hoffer Gittell and Cindy Thomas, three rounds of expert fact-checking, and a professional proofread.</p>
+        <div class="testimonial-author">Expert Reviewers</div>
+        <div class="testimonial-role">Manuscript Review Panel · November 2026</div>
+      </div>
+      <div class="testimonial-card fade-up delay-2">
+        <p class="testimonial-text">Candidate endorsers include former FDA leadership, life-sciences investors, biopharma CEOs, and academic clinical leaders. Endorsements will be published here as confirmed.</p>
+        <div class="testimonial-author">Endorsers Forthcoming</div>
+        <div class="testimonial-role">Publication Date: January 27, 2027</div>
+      </div>
+    </div>
+
+    <!-- Submit testimonial form -->
+    <div class="testimonial-submit fade-up" id="submit-testimonial">
+      <h3>Advance Reader? Submit Your Endorsement</h3>
+      <p>If you've received an advance copy and would like to provide an endorsement or testimonial, please submit it here.</p>
+      <form id="testimonialForm" style="max-width:640px;margin:0 auto;text-align:left;">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="t-name">Full Name</label>
+            <input type="text" id="t-name" name="name" placeholder="Dr. Jane Smith" required>
+          </div>
+          <div class="form-group">
+            <label for="t-title">Title &amp; Organization</label>
+            <input type="text" id="t-title" name="title" placeholder="Chief Medical Officer, Acme Pharma">
+          </div>
+          <div class="form-group full">
+            <label for="t-quote">Your Endorsement</label>
+            <textarea id="t-quote" name="quote" placeholder="Share your thoughts on the book..."></textarea>
+          </div>
+          <div class="form-group">
+            <label for="t-email">Email (not published)</label>
+            <input type="email" id="t-email" name="email" placeholder="your@email.com">
+          </div>
+          <div class="form-group">
+            <label for="t-consent">Permission to Publish</label>
+            <select id="t-consent" name="consent">
+              <option value="">Select one</option>
+              <option value="yes-full">Yes — use my name and quote</option>
+              <option value="yes-anon">Yes — use quote anonymously</option>
+              <option value="no">No — this is private feedback</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="form-submit">Submit Endorsement</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ─── NEWS & OP-EDS ─── -->
+<section class="section alt" id="news">
+  <div class="container">
+    <span class="section-label">News, Op-Eds &amp; Announcements</span>
+    <h2 class="section-title">The <em>Conversation</em> Continues</h2>
+    <div class="divider"></div>
+    <p class="lead">Ongoing commentary, op-eds, and announcements from Dr. Belotte as the book's ideas engage policymakers, practitioners, and investors.</p>
+
+    <div class="news-grid">
+      <div class="news-card fade-up">
+        <div class="news-card-top">
+          <div class="news-tag nt-announce">Announcement</div>
+          <h3>Publication Date Confirmed: January 27, 2027</h3>
+          <div class="news-date">December 2026</div>
+        </div>
+        <div class="news-card-body">
+          <p>New England Gynecology Plus PLLC confirms the publication date for <em>The Alchemy of Agency</em>. Trade paperback, hardcover, and e-book editions will be available simultaneously via Amazon KDP and IngramSpark distribution.</p>
+          <a href="#order" class="news-read-more">Pre-Order Now →</a>
+        </div>
+      </div>
+      <div class="news-card fade-up delay-2">
+        <div class="news-card-top">
+          <div class="news-tag nt-oped">Op-Ed · Forthcoming</div>
+          <h3>STAT First Opinion: The Altitude Problem in Drug Development</h3>
+          <div class="news-date">Launch Week · January 2027</div>
+        </div>
+        <div class="news-card-body">
+          <p>Dr. Belotte's first STAT First Opinion piece, planned for launch week, connects the Strategic Altitude Stack to current policy inflection points — Medicare negotiation, BIOSECURE, and Project Optimus.</p>
+          <a href="mailto:consulting@negplushealth.com?subject=Media%20Inquiry%20%E2%80%94%20The%20Alchemy%20of%20Agency" class="news-read-more">Media Inquiries →</a>
+        </div>
+      </div>
+      <div class="news-card fade-up delay-3">
+        <div class="news-card-top">
+          <div class="news-tag nt-oped">Op-Ed · Forthcoming</div>
+          <h3>STAT First Opinion: Follow-Up Piece — 4–6 Weeks Post-Launch</h3>
+          <div class="news-date">February–March 2027</div>
+        </div>
+        <div class="news-card-body">
+          <p>A second STAT First Opinion op-ed planned for 4–6 weeks after launch, deepening the policy and practice discussion. Additional trade-press commentary will be pitched to Endpoints News, Fierce Pharma, BioSpace, and Pharmaceutical Executive.</p>
+          <a href="#submit-news" class="news-read-more">Subscribe for Updates →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- News/Updates subscription -->
+    <div class="news-submit-row fade-up" id="submit-news">
+      <div>
+        <h3 style="font-size:1.1rem;font-weight:800;color:var(--text-dark);margin-bottom:0.3rem;">Stay Informed</h3>
+        <p style="font-size:0.88rem;color:var(--gray);line-height:1.6;">Receive op-ed alerts, speaking announcements, and book news directly from the author.</p>
+      </div>
+      <a href="mailto:consulting@negplushealth.com?subject=Subscribe%20%E2%80%94%20The%20Alchemy%20of%20Agency%20Updates&body=Please%20add%20me%20to%20the%20mailing%20list%20for%20updates%20about%20The%20Alchemy%20of%20Agency.%0A%0AName%3A%0AOrganization%3A%0AEmail%3A" class="btn btn-gold" style="white-space:nowrap;flex-shrink:0;">Subscribe for Updates</a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── SPEAKING & AUTHOR EVENTS ─── -->
+<section class="section" id="speaking">
+  <div class="container">
+    <span class="section-label">Speaking &amp; Author Events</span>
+    <h2 class="section-title">Book Dr. Belotte for Your <em>Event</em></h2>
+    <div class="divider"></div>
+    <div class="speaking-grid">
+      <div>
+        <p style="font-size:0.98rem;color:var(--text-mid);line-height:1.9;margin-bottom:1.5rem;">Dr. Belotte is available for keynote presentations, panel discussions, grand rounds, podcast appearances, and corporate workshops built around the frameworks introduced in <em>The Alchemy of Agency</em>. His speaking covers the Strategic Altitude Stack, the economics of innovation, the BIOSECURE Act and supply-chain risk, and the ethics of drug development decision-making.</p>
+        <div class="speaking-features">
+          <div class="speak-feat fade-up">
+            <h4>The Strategic Altitude Stack Workshop</h4>
+            <p>A 60-minute interactive session for clinical development, regulatory, and market-access teams. Teams leave with a framework they can apply to their own programs immediately.</p>
+          </div>
+          <div class="speak-feat fade-up delay-2">
+            <h4>Keynote: The Altitude Problem in Drug Development</h4>
+            <p>Designed for industry conferences, investor summits, and executive programs — connecting the book's frameworks to current policy events (Medicare negotiation, BIOSECURE, Project Optimus).</p>
+          </div>
+          <div class="speak-feat fade-up delay-3">
+            <h4>Academic Grand Rounds &amp; Course Guest Lectures</h4>
+            <p>Tailored for medical schools, executive MBA programs, translational medicine, and regulatory science courses. The Teaching Guide (Appendix B) and Discussion Prompts (Appendix C) support course adoption.</p>
+          </div>
+          <div class="speak-feat fade-up">
+            <h4>Podcast &amp; Media Appearances</h4>
+            <p>Available for biotech, healthcare strategy, and life-sciences investor podcasts — with supporting commentary in Endpoints News, STAT, Fierce Pharma, and Health Affairs Forefront.</p>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up delay-2">
+        <div style="background:var(--cream);border-radius:18px;padding:2rem;border:1px solid var(--border);">
+          <span class="section-label" style="margin-bottom:1rem;display:block;">Book a Speaking Engagement</span>
+          <form id="speakingForm">
+            <div style="display:flex;flex-direction:column;gap:1rem;">
+              <div class="form-group">
+                <label for="s-name">Your Name</label>
+                <input type="text" id="s-name" name="name" placeholder="Full name" required>
+              </div>
+              <div class="form-group">
+                <label for="s-org">Organization</label>
+                <input type="text" id="s-org" name="org" placeholder="Company / Institution">
+              </div>
+              <div class="form-group">
+                <label for="s-event">Event / Venue</label>
+                <input type="text" id="s-event" name="event" placeholder="Conference, grand rounds, podcast...">
+              </div>
+              <div class="form-group">
+                <label for="s-date">Proposed Date</label>
+                <input type="text" id="s-date" name="date" placeholder="e.g. March 2027">
+              </div>
+              <div class="form-group">
+                <label for="s-format">Format</label>
+                <select id="s-format" name="format">
+                  <option value="">Select format</option>
+                  <option>Keynote</option>
+                  <option>Workshop</option>
+                  <option>Panel / Discussion</option>
+                  <option>Grand Rounds / Lecture</option>
+                  <option>Podcast</option>
+                  <option>Course Guest Lecture</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="s-email">Your Email</label>
+                <input type="email" id="s-email" name="email" placeholder="your@email.com" required>
+              </div>
+            </div>
+            <button type="submit" class="form-submit" style="width:100%;margin-top:1.25rem;">Submit Speaking Request</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── MEDIA KIT ─── -->
+<section class="section alt" id="media">
+  <div class="container">
+    <span class="section-label">Media &amp; Press</span>
+    <h2 class="section-title">Media <em>Kit</em></h2>
+    <div class="divider"></div>
+    <p class="lead">Materials for journalists, editors, podcast hosts, and event organizers covering the book or Dr. Belotte's work.</p>
+    <div class="media-grid">
+      <div class="media-card fade-up">
+        <div class="media-icon">📄</div>
+        <h4>Author Bio</h4>
+        <p>Short and long-form bios of Dr. Jimmy Belotte, MD, PhD, MBA, FACOG — suitable for programs, media profiles, and event materials.</p>
+        <a href="mailto:consulting@negplushealth.com?subject=Media%20Kit%20Request%20%E2%80%94%20Author%20Bio" class="media-link">Request Bio →</a>
+      </div>
+      <div class="media-card fade-up delay-2">
+        <div class="media-icon">🖼️</div>
+        <h4>Author Photo &amp; Book Cover</h4>
+        <p>High-resolution author headshot and book cover art for print and digital media. Available in JPEG and PNG formats.</p>
+        <a href="mailto:consulting@negplushealth.com?subject=Media%20Kit%20Request%20%E2%80%94%20Photos" class="media-link">Request Images →</a>
+      </div>
+      <div class="media-card fade-up">
+        <div class="media-icon">📋</div>
+        <h4>Press Release &amp; One-Sheet</h4>
+        <p>Official publication announcement press release and a one-page book summary suitable for media outreach and event programs.</p>
+        <a href="mailto:consulting@negplushealth.com?subject=Media%20Kit%20Request%20%E2%80%94%20Press%20Release" class="media-link">Request Press Release →</a>
+      </div>
+      <div class="media-card fade-up delay-2">
+        <div class="media-icon">🎙️</div>
+        <h4>Interview &amp; Q&amp;A Topics</h4>
+        <p>Suggested interview questions, podcast talking points, and discussion topics for media appearances, aligned to current industry news.</p>
+        <a href="mailto:consulting@negplushealth.com?subject=Media%20Kit%20Request%20%E2%80%94%20Interview%20Topics" class="media-link">Request Topics →</a>
+      </div>
+    </div>
+    <div style="margin-top:2.5rem;text-align:center;" class="fade-up">
+      <p style="font-size:0.9rem;color:var(--gray);margin-bottom:1.25rem;">For all media inquiries, review copies, or interview requests:</p>
+      <a href="mailto:consulting@negplushealth.com?subject=Media%20Inquiry%20%E2%80%94%20The%20Alchemy%20of%20Agency" class="btn btn-gold">Contact Press</a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── ABOUT THE AUTHOR ─── -->
+<section class="section navy" id="author">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 2fr;gap:4rem;align-items:center;">
+      <div class="fade-up" style="text-align:center;">
+        <div style="width:160px;height:160px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold-mid));display:flex;align-items:center;justify-content:center;margin:0 auto 1.5rem;font-size:3.5rem;border:4px solid rgba(255,255,255,0.15);box-shadow:0 8px 32px rgba(0,0,0,0.3);">👨‍⚕️</div>
+        <h3 style="font-size:1.2rem;font-weight:800;color:var(--white);">Jimmy Belotte</h3>
+        <p style="font-size:0.82rem;color:rgba(255,255,255,0.6);margin-top:0.3rem;">MD · PhD · MBA · FACOG</p>
+      </div>
+      <div class="fade-up delay-2">
+        <span class="section-label">About the Author</span>
+        <h2 class="section-title" style="margin-bottom:0.75rem;">Physician. Scientist.<br>Founder. <em>Author.</em></h2>
+        <div class="divider"></div>
+        <p style="font-size:0.95rem;color:rgba(255,255,255,0.75);line-height:1.9;margin-bottom:1rem;">Dr. Jimmy Belotte, MD, PhD, MBA, FACOG, writes from inside all three worlds the book connects: the clinic, the pharmaceutical enterprise, and the startup. He brings oncology clinical development experience from GSK, where he worked with multidisciplinary teams on global oncology programs.</p>
+        <p style="font-size:0.95rem;color:rgba(255,255,255,0.75);line-height:1.9;margin-bottom:1rem;">As Founder and CEO of NEG+ Innovations, Inc., a women's health medical-device company selected for the University of Michigan's Perot Jain TechLab, he is a named inventor on multiple provisional patent applications. He is also a former faculty member at Wayne State University School of Medicine and Albert Einstein College of Medicine, where he led NIH-funded translational research.</p>
+        <p style="font-size:0.95rem;color:rgba(255,255,255,0.75);line-height:1.9;margin-bottom:2rem;">Published in <em>Trials</em>, <em>Reproductive Sciences</em>, <em>PLOS ONE</em>, and <em>Gynecologic Oncology</em>, he is also President of the Rotary Club of Weston and Wayland (2026–2027) and Principal of New England Gynecology Plus PLLC.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <a href="team.html#belotte" class="btn btn-gold" style="font-size:0.85rem;padding:11px 26px;">Full Bio →</a>
+          <a href="consulting.html" class="btn btn-ghost" style="font-size:0.85rem;padding:11px 26px;">Consulting Practice</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CONTACT THE AUTHOR ─── -->
+<section class="section" id="contact-book">
+  <div class="container">
+    <span class="section-label">Get in Touch</span>
+    <h2 class="section-title">Contact <em>the Author</em></h2>
+    <div class="divider"></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;">
+      <div class="fade-up">
+        <p style="font-size:0.98rem;color:var(--text-mid);line-height:1.9;margin-bottom:1.5rem;">Whether you're interested in a review copy, a speaking engagement, a bulk order, a course adoption, or simply want to continue the conversation — reach out directly to Dr. Belotte and the NEG Plus PLLC team.</p>
+        <div style="display:flex;flex-direction:column;gap:1rem;">
+          <div style="display:flex;align-items:center;gap:14px;padding:1.1rem 1.5rem;background:var(--cream);border-radius:12px;border:1px solid var(--border);">
+            <span style="font-size:1.5rem;">📧</span>
+            <div>
+              <div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--gold);margin-bottom:0.2rem;">Email</div>
+              <a href="mailto:consulting@negplushealth.com" style="font-size:0.9rem;font-weight:600;color:var(--text-dark);text-decoration:none;">consulting@negplushealth.com</a>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:14px;padding:1.1rem 1.5rem;background:var(--cream);border-radius:12px;border:1px solid var(--border);">
+            <span style="font-size:1.5rem;">🌐</span>
+            <div>
+              <div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--gold);margin-bottom:0.2rem;">Publisher</div>
+              <span style="font-size:0.9rem;font-weight:600;color:var(--text-dark);">New England Gynecology Plus PLLC</span>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:14px;padding:1.1rem 1.5rem;background:var(--cream);border-radius:12px;border:1px solid var(--border);">
+            <span style="font-size:1.5rem;">📅</span>
+            <div>
+              <div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--gold);margin-bottom:0.2rem;">Publication Date</div>
+              <span style="font-size:0.9rem;font-weight:600;color:var(--text-dark);">January 27, 2027</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up delay-2">
+        <form id="contactForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="c-name">Full Name</label>
+              <input type="text" id="c-name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label for="c-email">Email</label>
+              <input type="email" id="c-email" name="email" placeholder="your@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="c-org">Organization</label>
+              <input type="text" id="c-org" name="org" placeholder="Company / Institution">
+            </div>
+            <div class="form-group">
+              <label for="c-purpose">Purpose</label>
+              <select id="c-purpose" name="purpose">
+                <option value="">Select one</option>
+                <option>Review Copy Request</option>
+                <option>Speaking Engagement</option>
+                <option>Bulk / Course Order</option>
+                <option>Media Inquiry</option>
+                <option>Endorsement</option>
+                <option>General Feedback</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="c-message">Message</label>
+              <textarea id="c-message" name="message" placeholder="Tell us how we can help..."></textarea>
+            </div>
+          </div>
+          <button type="submit" class="form-submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CTA STRIP ─── -->
+<div class="cta-strip">
+  <div class="container">
+    <h2>Ready to Read <em>The Alchemy of Agency?</em></h2>
+    <p>Publishing January 27, 2027. Pre-order your copy or inquire about bulk orders, speaking, or course adoption today.</p>
+    <div class="cta-btns">
+      <a href="#order" class="btn btn-gold">Pre-Order Now</a>
+      <a href="consulting.html#contact" class="btn btn-ghost">Engage Our Consulting Practice</a>
+    </div>
+  </div>
+</div>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="logo_nav.png" class="f-logo" alt="NEG+ PLLC">
+      <p>New England Gynecology Plus PLLC — a physician-led consulting and care delivery organization serving clients and patients across New England and beyond.</p>
+      <p class="f-note">NEG Plus PLLC is a registered Professional Limited Liability Company. <em>The Alchemy of Agency</em> is published under the author's imprint. Care delivery services are in pre-launch development; anticipated patient-facing launch 2027.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Navigate</h5>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="consulting.html">Consulting</a>
+      <a href="care-delivery.html">Care Delivery</a>
+      <a href="team.html">Leadership</a>
+      <a href="book.html">The Book</a>
+    </div>
+    <div class="footer-col">
+      <h5>The Book</h5>
+      <a href="book.html#order">Order / Pre-Order</a>
+      <a href="book.html#about-book">About the Book</a>
+      <a href="book.html#altitude-stack">Altitude Stack</a>
+      <a href="book.html#testimonials">Endorsements</a>
+      <a href="book.html#news">News &amp; Op-Eds</a>
+      <a href="book.html#speaking">Speaking</a>
+      <a href="book.html#media">Media Kit</a>
+    </div>
+    <div class="footer-col">
+      <h5>Consulting</h5>
+      <a href="consulting.html#capabilities">Clinical Strategy</a>
+      <a href="consulting.html#capabilities">Financial Advisory</a>
+      <a href="consulting.html#drug-development">Drug Development</a>
+      <a href="consulting.html#device-development">Device Development</a>
+      <a href="consulting.html#engagements">Engagement Models</a>
+    </div>
+    <div class="footer-col">
+      <h5>Organizations</h5>
+      <a href="https://www.acog.org" target="_blank" rel="noopener">ACOG</a>
+      <a href="https://www.sgo.org" target="_blank" rel="noopener">SGO</a>
+      <a href="https://www.raps.org" target="_blank" rel="noopener">RAPS</a>
+      <a href="https://www.bio.org" target="_blank" rel="noopener">BIO</a>
+      <a href="https://www.statnews.com" target="_blank" rel="noopener">STAT News</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2026 New England Gynecology Plus PLLC. All rights reserved. <em>The Alchemy of Agency</em> is an independent publication; the views expressed are the author's own. This website is for informational purposes only and does not constitute medical advice.</div>
+    <div style="color:rgba(255,255,255,0.22);font-size:0.7rem;white-space:nowrap;">NEG Plus PLLC</div>
+  </div>
+</footer>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8D4EV2M8DX"></script>
+<script>
+// ─── Hamburger ───────────────────────────────────────────────
+const ham = document.getElementById('ham');
+const mob = document.getElementById('mob');
+ham.addEventListener('click', () => {
+  ham.classList.toggle('open');
+  mob.classList.toggle('open');
+});
+document.querySelectorAll('.mobile-menu a').forEach(a => {
+  a.addEventListener('click', () => {
+    ham.classList.remove('open');
+    mob.classList.remove('open');
+  });
+});
+
+// ─── Fade-up animations ──────────────────────────────────────
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
+
+// ─── Forms → mailto fallback ─────────────────────────────────
+function formToMailto(formEl, to, subject, fields) {
+  formEl.addEventListener('submit', function(e) {
+    e.preventDefault();
+    const data = new FormData(formEl);
+    const body = fields.map(f => `${f.label}: ${data.get(f.name) || '(blank'}`).join('\n');
+    window.location.href = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  });
+}
+
+const tForm = document.getElementById('testimonialForm');
+if (tForm) formToMailto(tForm, 'consulting@negplushealth.com', 'Endorsement — The Alchemy of Agency', [
+  {label:'Name', name:'name'}, {label:'Title', name:'title'}, {label:'Quote', name:'quote'}, {label:'Email', name:'email'}, {label:'Permission', name:'consent'}
+]);
+
+const sForm = document.getElementById('speakingForm');
+if (sForm) formToMailto(sForm, 'consulting@negplushealth.com', 'Speaking Request — The Alchemy of Agency', [
+  {label:'Name', name:'name'}, {label:'Organization', name:'org'}, {label:'Event', name:'event'}, {label:'Date', name:'date'}, {label:'Format', name:'format'}, {label:'Email', name:'email'}
+]);
+
+const cForm = document.getElementById('contactForm');
+if (cForm) formToMailto(cForm, 'consulting@negplushealth.com', 'Book Inquiry — The Alchemy of Agency', [
+  {label:'Name', name:'name'}, {label:'Email', name:'email'}, {label:'Organization', name:'org'}, {label:'Purpose', name:'purpose'}, {label:'Message', name:'message'}
+]);
+</script>
+<script src="ga-events.js"></script>
+</body>
+</html>
