@@ -153,7 +153,7 @@ nav {
 }
 .cover-top-rule { width: 60px; height: 3px; background: var(--gold); margin: 0 auto 1.4rem; }
 .cover-title-wh { font-size: 1.5rem; font-weight: 800; color: #111111; line-height: 1.1; letter-spacing: -0.5px; margin-bottom: 0.5rem; position: relative; z-index: 1; }
-.cover-subtitle-wh { font-size: 0.6rem; color: #555555; letter-spacing: 1.8px; text-transform: uppercase; line-height: 1.6; margin-bottom: 1.8rem; position: relative; z-index: 1; }
+.cover-subtitle-wh { font-size: 0.6rem; color: #555555; letter-spacing: 0.8px; text-transform: uppercase; line-height: 1.65; margin-bottom: 1.8rem; position: relative; z-index: 1; }
 .cover-mid-rule { width: 36px; height: 1.5px; background: #CCCCCC; margin: 0 auto 1.4rem; position: relative; z-index: 1; }
 .cover-author-wh { font-size: 0.72rem; color: #444444; letter-spacing: 0.8px; font-weight: 600; position: relative; z-index: 1; }
 .cover-pub-wh { font-size: 0.58rem; color: #888888; letter-spacing: 1.5px; text-transform: uppercase; margin-top: 0.3rem; position: relative; z-index: 1; }
@@ -194,9 +194,9 @@ nav {
 .stack-tier:hover { transform: translateY(-4px); z-index: 1; }
 .stack-num { font-size: 0.58rem; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; opacity: 0.45; color: var(--white); }
 .stack-icon { width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; }
-.stack-icon img { width: 44px; height: 44px; }
-.stack-label { font-size: 0.72rem; font-weight: 700; color: var(--white); line-height: 1.3; }
-.stack-desc { font-size: 0.6rem; color: rgba(255,255,255,0.5); line-height: 1.4; }
+.stack-icon svg { width: 44px; height: 44px; filter: invert(1); }
+.stack-label { font-size: 0.68rem; font-weight: 700; color: var(--white); line-height: 1.25; word-break: break-word; }
+.stack-desc { font-size: 0.58rem; color: rgba(255,255,255,0.6); line-height: 1.4; }
 .t1 { background: #191919; border-right: 1px solid rgba(255,255,255,0.05); }
 .t2 { background: #202020; border-right: 1px solid rgba(255,255,255,0.05); }
 .t3 { background: #282828; border-right: 1px solid rgba(255,255,255,0.05); }
@@ -333,8 +333,7 @@ footer { background: var(--black); color: rgba(255,255,255,0.55); padding: 60px 
   .hamburger { display: flex; }
   .book-hero-inner { grid-template-columns: 1fr; gap: 3rem; }
   .book-cover-frame { order: -1; }
-  .book-cover-visual { width: 220px; height: 308px; }
-  .stack-grid { grid-template-columns: repeat(4, 1fr); }
+  .book-cover-visual { width: 240px; height: 336px; }
   .order-grid { grid-template-columns: 1fr 1fr; }
   .news-grid { grid-template-columns: 1fr 1fr; }
   .media-grid { grid-template-columns: 1fr 1fr; }
@@ -344,7 +343,9 @@ footer { background: var(--black); color: rgba(255,255,255,0.55); padding: 60px 
 @media (max-width: 768px) {
   .book-hero { padding: 80px 1.25rem 70px; min-height: auto; }
   .section { padding: 64px 1.25rem; }
-  .stack-grid { grid-template-columns: repeat(4, 1fr); }
+  /* Stack: flex + justify-content:center so orphaned last row is centered */
+  .stack-grid { display: flex; flex-wrap: wrap; justify-content: center; }
+  .stack-tier { width: 25%; min-width: 0; }
   .order-grid { grid-template-columns: 1fr; }
   .takeaways-grid { grid-template-columns: 1fr; }
   .testimonial-grid { grid-template-columns: 1fr; }
@@ -356,7 +357,7 @@ footer { background: var(--black); color: rgba(255,255,255,0.55); padding: 60px 
   .footer-brand { grid-column: 1 / -1; }
 }
 @media (max-width: 480px) {
-  .stack-grid { grid-template-columns: repeat(3, 1fr); }
+  .stack-tier { width: 33.333%; }
   .footer-inner { grid-template-columns: 1fr; }
   .media-grid { grid-template-columns: 1fr; }
   .distrib-row { justify-content: flex-start; }
@@ -505,7 +506,7 @@ footer { background: var(--black); color: rgba(255,255,255,0.55); padding: 60px 
       <div class="book-cover-visual">
         <div class="cover-top-rule"></div>
         <div class="cover-title-wh">The Alchemy<br>of Agency</div>
-        <div class="cover-subtitle-wh">How Drug Development<br>Really Happens</div>
+        <div class="cover-subtitle-wh">How Drug Development Really Happens</div>
         <div class="cover-mid-rule"></div>
         <div class="cover-author-wh">Jimmy Belotte</div>
         <div class="cover-pub-wh">MD · PhD · MBA · FACOG</div>
@@ -584,43 +585,43 @@ footer { background: var(--black); color: rgba(255,255,255,0.55); padding: 60px 
     <div class="stack-grid fade-up" style="margin-top:3rem;">
       <div class="stack-tier t1">
         <div class="stack-num">Tier 1</div>
-        <div class="stack-icon"><img src="image8.svg" alt="Biology"></div>
+        <div class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44"><g fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round"><circle cx="22" cy="22" r="4.5"/><line x1="22" y1="17.5" x2="22" y2="10"/><circle cx="22" cy="7" r="3.5"/><line x1="25.9" y1="24.3" x2="31.4" y2="28.7"/><circle cx="34" cy="31" r="3.5"/><line x1="18.1" y1="24.3" x2="12.6" y2="28.7"/><circle cx="10" cy="31" r="3.5"/></g></svg></div>
         <div class="stack-label">Biology</div>
-        <div class="stack-desc">Mechanism, target, molecule</div>
+        <div class="stack-desc">Target biology, mechanism of action</div>
       </div>
       <div class="stack-tier t2">
         <div class="stack-num">Tier 2</div>
-        <div class="stack-icon"><img src="image7.svg" alt="Clinical"></div>
+        <div class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44"><g fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 6 L15 16"/><path d="M31 6 L29 16"/><path d="M15 16 Q15 22 22 22 Q29 22 29 16"/><path d="M22 22 L22 31 Q22 39 30 39"/><circle cx="30" cy="39" r="3.5"/><circle cx="30" cy="39" r="1.2" fill="#000" stroke="none"/></g></svg></div>
         <div class="stack-label">Clinical</div>
-        <div class="stack-desc">Trial design, endpoints, dose</div>
+        <div class="stack-desc">Phase design, endpoints, evidence</div>
       </div>
       <div class="stack-tier t3">
         <div class="stack-num">Tier 3</div>
-        <div class="stack-icon"><img src="image6.svg" alt="Regulatory"></div>
+        <div class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44"><g fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round"><polygon points="4,19 22,6 40,19" stroke-width="2.5"/><g stroke-width="2.5"><line x1="9" y1="21" x2="9" y2="35"/><line x1="15.5" y1="21" x2="15.5" y2="35"/><line x1="22" y1="21" x2="22" y2="35"/><line x1="28.5" y1="21" x2="28.5" y2="35"/><line x1="35" y1="21" x2="35" y2="35"/></g><line x1="5" y1="35" x2="39" y2="35" stroke-width="2.5"/><line x1="3" y1="38" x2="41" y2="38" stroke-width="2"/><line x1="1" y1="41" x2="43" y2="41" stroke-width="2"/></g></svg></div>
         <div class="stack-label">Regulatory</div>
-        <div class="stack-desc">FDA, EMA, CMS pathways</div>
+        <div class="stack-desc">FDA, EMA, global approval</div>
       </div>
       <div class="stack-tier t4">
         <div class="stack-num">Tier 4</div>
-        <div class="stack-icon"><img src="image5.svg" alt="Reimbursement"></div>
+        <div class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44"><g fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round"><line x1="22" y1="4" x2="22" y2="40"/><path d="M31 13 Q31 7 22 7 Q13 7 13 15 Q13 22 22 22 Q31 22 31 29 Q31 37 22 37 Q13 37 13 31"/></g></svg></div>
         <div class="stack-label">Reimbursement</div>
         <div class="stack-desc">Payer, pricing, HTA</div>
       </div>
       <div class="stack-tier t5">
         <div class="stack-num">Tier 5</div>
-        <div class="stack-icon"><img src="image4.svg" alt="Enterprise"></div>
+        <div class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44"><g><path d="M15.454939935862253 2.0112518290903445 C19.274885246350976 0.5406542378562931, 25.225696556850806 1.5119104108427681, 29.218168699257447 3.1664708571139606 C33.21064084166409 4.821031303385153, 37.31922777596957 8.226190568180437, 39.409772790302085 11.9386145067175 C41.5003178046346 15.651038445254562, 42.44591210252453 21.171330188638773, 41.76143878525252 25.441014488336332 C41.076965467980514 29.71069878803389, 38.51357704130306 34.66670285770364, 35.30293288667003 37.55672030490285 C32.092288732037 40.44673775210207, 26.75743365434212 42.826435947831406, 22.497573857454352 42.7811191715316 C18.237714060566585 42.735802395231794, 13.06745436895225 40.15848811668676, 9.74377410534343 37.28481964710403 C6.4200938417346105 34.4111511775213, 3.3873558435743347 29.884501726466272, 2.555492275801438 25.539108354035196 C1.7236287080285408 21.19371498160412, 2.3158443465186114 15.306348520576183, 4.752592698706049 11.212459412517571 C7.189341050893487 7.118570304458959, 14.63630886507755 2.441308025570021, 17.175982388926066 0.9757737056835261 C19.71565591277458 -0.4897606142029691, 19.814943618782493 1.9286629842358038, 19.990633841797138 2.4192534931985996 M20.987734555251723 1.723009994891811 C24.899297315247 1.3614028802334477, 30.736263672548326 2.9311978961136376, 34.20632953527429 5.542428312858437 C37.67639539800026 8.153658729603237, 40.881452655981136 12.893387438955454, 41.80812973160752 17.390392495360608 C42.73480680723391 21.887397551765762, 41.730023346426336 28.72750395448284, 39.76639198903262 32.52445865128936 C37.802760631638904 36.321413348095874, 34.11270343301535 38.45110875041934, 30.026341587245206 40.1721206761997 C25.939979741475067 41.89313260198006, 19.431801954392213 44.09797981112978, 15.248220914411785 42.85053020597154 C11.064639874431357 41.60308060081329, 7.012197839307532 36.534445797896524, 4.924855347362641 32.68742304525023 C2.8375128554177493 28.84040029260393, 2.2666894048043136 24.07310532669011, 2.724165962742436 19.768393690093752 C3.1816425206805588 15.463682053497394, 4.678104841412331 10.120729896649351, 7.669714694991377 6.859153225672065 C10.661324548570423 3.597576554694779, 18.284821063838024 1.1726299188927327, 20.673825084216713 0.19893366423003656 C23.0628291045954 -0.7747625904326597, 21.842678893262395 0.2998557966876879, 22.00373881726352 1.0169756976958872" stroke="#141414" stroke-width="1.7999999999999998" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g fill="none" stroke="#EFE6D0" stroke-width="1.5"><g><path d="M13 31 C12.31460166722536 17.937078635394574, 21.3228091314435 11.919583909213543, 32 12 M32 12 C32.434881646931174 24.571979014575483, 26.599012573063373 30.33591434210539, 13 31 M13 31 C13 31, 13 31, 13 31" stroke="#141414" stroke-width="2.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M13 31 C15.016464386302614 28.63324936854535, 17.645569070904294 26.4066187780275, 25 19" stroke="#141414" stroke-width="2.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g></svg></div>
         <div class="stack-label">Enterprise</div>
         <div class="stack-desc">Governance, capital, boards</div>
       </div>
       <div class="stack-tier t6">
         <div class="stack-num">Tier 6</div>
-        <div class="stack-icon"><img src="image3.svg" alt="Geopolitical"></div>
+        <div class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44"><g><path d="M16.755704682115372 1.8600818366186296 C20.64939405125478 0.19071040433463238, 25.733005140987313 0.07378902918849217, 29.638977647246787 1.8671307373095303 C33.54495015350626 3.6604724454305684, 38.138506352107676 8.315753038916878, 40.19153971967221 12.620132085344858 C42.24457308723674 16.92451113177284, 42.94050926484401 23.27728114401881, 41.95717785263396 27.69340501587741 C40.97384644042391 32.109528887736005, 37.79694828776931 36.61179559289023, 34.291551246411906 39.11687531649644 C30.7861542050545 41.62195504010265, 25.420901905655548 43.01236556427566, 20.92479560448954 42.723883357514666 C16.42868930332353 42.43540115075367, 10.40669350981038 40.35826663951498, 7.314913439415857 37.385982075930464 C4.223133369021335 34.41369751234595, 2.739196454583171 29.44843407352409, 2.3741151821224094 24.89017597600756 C2.009033909661648 20.331917878491026, 2.760253135305444 13.95440046500645, 5.124425804651288 10.036433490831266 C7.488598473997133 6.118466516656081, 14.487273947726615 2.796902798403514, 16.559151198197476 1.3823741309564461 C18.631028448668335 -0.03215453649062194, 17.507002191907844 1.1100873065902714, 17.55568930747645 1.5492614861488576 M23.88988999450411 -0.14624672276492134 C27.83707801084691 0.21502292131715822, 33.25876237685347 4.437656011481119, 36.329558394905256 8.134775871633053 C39.40035441295704 11.831895731784988, 42.08710680037861 17.452012817645016, 42.314666102814826 22.036472438146685 C42.54222540525104 26.620932058648354, 40.5564415759207 32.11778222108573, 37.694914209522516 35.64153359464306 C34.83338684312433 39.16528496820038, 29.27878730170762 42.15290641327437, 25.14550190442572 43.17898067949062 C21.012216507143822 44.20505494570687, 16.51514241888875 44.095031084194844, 12.895201825831132 41.79797919194054 C9.275261232773515 39.50092729968624, 5.2179643540554945 33.71056231733438, 3.4258583460800196 29.396669325964822 C1.6337523381045445 25.08277633459527, 0.8110976480424499 19.964540054329834, 2.1425657779782803 15.914621243723218 C3.4740339079141105 11.864702433116602, 7.5495187085133875 7.642598002618536, 11.414667125695003 5.097156462325117 C15.279815542876618 2.5517149220316977, 23.070176896410782 1.3924585549916855, 25.33345628106797 0.6419720019627029 C27.59673566572516 -0.10851455106627961, 25.101941126927727 0.18538706935497257, 24.99434343363813 0.5942371441512222" stroke="#141414" stroke-width="1.7999999999999998" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g fill="none" stroke="#EFE6D0" stroke-width="1.5"><g><path d="M15.146061368534443 14.181134036594237 C15.743808271266136 14.23972871300463, 16.71328036678629 14.61708275349393, 17.20123246581303 15.119044817194855 C17.689184564839767 15.621006880895779, 18.059726118461093 16.617035718770698, 18.07377396269488 17.19290641879978 C18.087821806928666 17.76877711882886, 17.71294924370127 18.148803002559443, 17.285519531215748 18.574269017369343 C16.858089818730225 18.99973503217924, 16.11564442202053 19.537998847517507, 15.509195687781743 19.74570250765918 C14.902746953542955 19.95340616780085, 14.170181723028831 20.065996098848405, 13.646827125783018 19.820490978219368 C13.123472528537205 19.57498585759033, 12.595194353024285 18.84876486555185, 12.369068104306862 18.272671783884963 C12.14294185558944 17.696578702218076, 12.087805031837043 17.060090698855433, 12.290069633478485 16.36393248821805 C12.492334235119927 15.667774277580667, 13.092638466491064 14.481040180217722, 13.582655714155509 14.095722520060662 C14.072672961819954 13.710404859903601, 14.937169596379272 14.084521841691155, 15.230173119465158 14.05202652727569 C15.523176642551045 14.019531212860224, 15.356835949079619 13.80591632959235, 15.340676852670823 13.900750633567867" stroke="#141414" stroke-width="2.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M15 20 C14.963920704808226 22.31794953658711, 15.36876878612875 24.362282276465557, 15 31" stroke="#141414" stroke-width="2.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M23.11661496959685 12.233976955874358 C23.684620590600854 12.25203998102085, 24.0236056828299 12.496507301722946, 24.529736294361353 12.871752827893623 C25.035866905892806 13.2469983540643, 25.929278069330596 13.903116560117004, 26.153398638785568 14.485450112898413 C26.37751920824054 15.067783665679821, 26.19943229335588 15.795875908403735, 25.874459711091173 16.36575414458207 C25.549487128826467 16.935632380760403, 24.84768338912397 17.61438746265113, 24.20356314519732 17.904719529968418 C23.559442901270675 18.195051597285705, 22.579240296049413 18.364790120027866, 22.00973824753129 18.1077465484858 C21.440236199013164 17.850702976943733, 21.12123550278502 16.993806224585747, 20.786550854088574 16.36245810071601 C20.45186620539213 15.731109976846275, 19.99339424205539 14.950689109907422, 20.00163035535262 14.319657805267381 C20.00986646864985 13.68862650062734, 20.299496145605982 12.948241841066556, 20.83596753387196 12.576270272875767 C21.372438922137935 12.204298704684978, 22.830620024543194 12.138889978483894, 23.220458684948476 12.087828396122646 C23.610297345353757 12.036766813761398, 23.283897955402153 12.284530710210191, 23.17499949630365 12.269900778708276" stroke="#141414" stroke-width="2.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M23 18 C23.32475847336198 20.26807934848126, 23.26767243819977 23.684901202241893, 23 31" stroke="#141414" stroke-width="2.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M30.3575144268152 16.223553440615554 C30.917088201723853 16.177692456676414, 31.657531967997496 16.60929204106215, 31.961317546917705 17.04952664401 C32.26510312583791 17.48976124695785, 32.203812735951665 18.25696484700313, 32.18022790033645 18.864961058302647 C32.15664306472123 19.472957269602166, 32.04900315248101 20.32424696293051, 31.8198085332264 20.697503911807114 C31.590613913971787 21.07076086068372, 31.334717256045874 20.97782536124235, 30.805060184808777 21.104502751562272 C30.27540311357168 21.231180141882195, 29.196496285696195 21.64577767697476, 28.641866105803825 21.45756825372666 C28.087235925911454 21.26935883047856, 27.68375944458471 20.533249068092363, 27.477279105454546 19.975246212073667 C27.270798766324383 19.41724335605497, 27.17038758333128 18.620878046391617, 27.40298407102285 18.10955111761448 C27.63558055871442 17.598224188837342, 28.354818263749944 17.128809250486288, 28.872858031603958 16.907284639410854 C29.39089779945797 16.68576002833542, 30.270214870802 16.83101983654558, 30.511222678146922 16.780403451161877 C30.752230485491843 16.729787065778176, 30.303884004590284 16.6219600471912, 30.31890487567348 16.603586327108648" stroke="#141414" stroke-width="2.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M30 22 C29.86808500183993 23.873913393137045, 30.08780346004539 25.672261620261708, 30 31" stroke="#141414" stroke-width="2.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M32 31 C31.9646443290485 29.5000072142039, 32.19369995800405 28.094176633123652, 33 24" stroke="#141414" stroke-width="2.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g></svg></div>
         <div class="stack-label">Geopolitical</div>
         <div class="stack-desc">Supply chain, BIOSECURE</div>
       </div>
       <div class="stack-tier t7">
         <div class="stack-num">Tier 7</div>
-        <div class="stack-icon"><img src="image2.svg" alt="Societal"></div>
+        <div class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44"><g><path d="M25.22414870046331 0.031394101347434145 C29.117445502230034 0.37011319749182103, 34.31352447816476 3.999912850735076, 37.14087836279841 7.756704341342852 C39.96823224743206 11.513495831950628, 42.144951980599714 17.944178373713203, 42.188272008265216 22.57214304499409 C42.23159203593072 27.200107716274974, 40.25253861475503 32.131797509173225, 37.40079852879143 35.52449236902816 C34.54905844282782 38.917187228883094, 29.345734234211477 42.03006086416143, 25.077831492483583 42.928312204123706 C20.809928750755688 43.826563544085985, 15.400120213913953 43.24595891566901, 11.793382078424056 40.91400040880183 C8.18664394293416 38.58204190193466, 5.01613352793748 33.238224793296155, 3.437402679544199 28.936561162920658 C1.858671831150918 24.634897532545164, 0.8047083896447467 19.459341273110645, 2.320996988064369 15.104018626548871 C3.8372855864839917 10.748695979987097, 8.157262749434688 4.949021987258025, 12.535134270061933 2.80462528355001 C16.913005790689176 0.6602285798419945, 25.402458031892582 2.1884521912173187, 28.58822611182784 2.237638404300778 C31.773994191763098 2.2868246173842377, 31.69981141677978 2.7372890232766642, 31.649742749673475 3.0997425620507677 M17.27929105603273 -0.09026215151358485 C21.18539473673583 -1.2142856909813153, 27.656984058324547 0.9506160209349286, 31.460932792023947 3.029804052150933 C35.26488152572335 5.108992083366937, 38.61498656295978 8.19072137931601, 40.102983458229126 12.38486603578244 C41.59098035349847 16.579010692248872, 41.72222536741765 23.455822452542208, 40.388914163640024 28.194671990949523 C39.0556029598624 32.93352152935684, 35.38129281703937 38.23570145808422, 32.103116235563355 40.817963266226336 C28.824939654087338 43.40022507436845, 24.78586435512639 44.28559055226969, 20.719854674783907 43.68824283980221 C16.653844994441425 43.090895127334726, 10.747106717675605 40.75485006954043, 7.70705815350847 37.23387699142146 C4.667009589341335 33.71290391330249, 3.0016089715340457 27.34339813239397, 2.479563289781094 22.56240437108837 C1.9575176080281422 17.78141060978277, 2.1014276046884084 12.010260920027466, 4.574784062990759 8.547914423587871 C7.048140521293108 5.085567927148276, 15.159654078206945 3.0052247445194142, 17.319702039595196 1.7883253924508011 C19.479750000983447 0.571426040382188, 17.37785332559766 0.8328814436169203, 17.535071831320263 1.2465183111761924" stroke="#141414" stroke-width="1.7999999999999998" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g fill="none" stroke="#EFE6D0" stroke-width="1.5"><g><path d="M17 15 C19.079462413210422 14.987663823655806, 20.93331469008699 15.141976747206412, 27 15 M27 15 C28.169263026771507 14.421247122995556, 29.019874118454755 16.239002429785767, 29 17 M29 17 C28.884744692833163 19.88328050421551, 29.339981059224346 23.4273602203466, 29 27 M29 27 C28.671684555523097 27.989749155101737, 28.211717251223885 29.5291156636551, 27 29 M27 29 C24.829480115044863 29.314427963108756, 22.898941962514073 28.779354614228943, 17 29 M17 29 C16.083211415725387 28.372566644661127, 14.364504437334835 27.498264089507423, 15 27 M15 27 C14.923811357549392 24.13825346948579, 15.337558790377342 20.695517152640967, 15 17 M15 17 C14.60899975132197 15.322426563220658, 16.22238188916687 15.070490138418972, 17 15 M17 15 C17 15, 17 15, 17 15" stroke="#141414" stroke-width="2.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M18 11 C17.939653117206504 11.727991599645465, 18.070782691386153 12.611704935412854, 18 15" stroke="#141414" stroke-width="2.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M26 11 C25.860375831115245 11.935481513738631, 25.909114196288584 12.553162888288497, 26 15" stroke="#141414" stroke-width="2.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M18 29 C18.061098545023984 29.8629714278318, 18.027445701191017 30.494620841164142, 18 33" stroke="#141414" stroke-width="2.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M26 29 C25.981821258932726 29.790461341924967, 25.865777206093448 30.716078794039788, 26 33" stroke="#141414" stroke-width="2.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M11 19 C11.711917083729059 18.912369403111004, 12.601591861192137 19.043844854699632, 15 19" stroke="#141414" stroke-width="2.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M11 25 C11.911943507418037 25.11479017784074, 12.719245058223605 24.980215685863048, 15 25" stroke="#141414" stroke-width="2.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M29 19 C29.831969931107015 19.045610952570478, 30.556898255255074 18.92498651702646, 33 19" stroke="#141414" stroke-width="2.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M29 25 C29.751996354795992 24.976431727300213, 30.67455145228654 24.869757348189875, 33 25" stroke="#141414" stroke-width="2.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g></svg></div>
         <div class="stack-label">Societal</div>
         <div class="stack-desc">Ethics, meaning, legacy</div>
       </div>
@@ -635,7 +636,7 @@ footer { background: var(--black); color: rgba(255,255,255,0.55); padding: 60px 
     <span class="section-label">Get the Book</span>
     <h2 class="section-title">Order or <em>Pre-Order</em></h2>
     <div class="divider"></div>
-    <p class="lead">Available January 27, 2027 on Amazon KDP, Apple Books, Kobo, Google Play, and through IngramSpark for bookstores and libraries. Bulk orders for teams, courses, and events available directly from the author.</p>
+    <p class="lead">Available January 27, 2027 on Amazon KDP, Apple Books, Kobo, Google Play Books, and through IngramSpark for bookstores and libraries. Bulk orders for teams, courses, and events available directly from the author.</p>
     <div class="order-grid">
       <div class="order-card fade-up">
         <div class="order-card-head pb-h">
@@ -646,7 +647,7 @@ footer { background: var(--black); color: rgba(255,255,255,0.55); padding: 60px 
         </div>
         <div class="order-card-body">
           <p class="order-detail">Priced for course adoption and team packs. Available on Amazon KDP and through any bookstore or library via IngramSpark at a 55% trade discount with returns. Also available through Barnes &amp; Noble Press distribution.</p>
-          <a href="mailto:consulting@negplushealth.com?subject=Pre-Order%20Inquiry%20%E2%80%94%20The%20Alchemy%20of%20Agency%20(Paperback)&body=I%20would%20like%20to%20pre-order%20the%20paperback%20edition%20of%20The%20Alchemy%20of%20Agency.%0A%0AName%3A%0AOrganization%3A%0AQuantity%3A%0AShipping%20Address%3A" class="order-cta order-cta-gold">Pre-Order Paperback</a>
+          <a href="mailto:jimmy.belotte@negplushealth.com?subject=Pre-Order%20Inquiry%20%E2%80%94%20The%20Alchemy%20of%20Agency%20(Paperback)&body=I%20would%20like%20to%20pre-order%20the%20paperback%20edition%20of%20The%20Alchemy%20of%20Agency.%0A%0AName%3A%0AOrganization%3A%0AQuantity%3A%0AShipping%20Address%3A" class="order-cta order-cta-gold">Pre-Order Paperback</a>
         </div>
       </div>
       <div class="order-card fade-up delay-2">
@@ -658,7 +659,7 @@ footer { background: var(--black); color: rgba(255,255,255,0.55); padding: 60px 
         </div>
         <div class="order-card-body">
           <p class="order-detail">Ideal for boards, executive gifts, and speaking events. Case laminate hardcover, available on Amazon KDP and through IngramSpark distribution to all major retailers.</p>
-          <a href="mailto:consulting@negplushealth.com?subject=Pre-Order%20Inquiry%20%E2%80%94%20The%20Alchemy%20of%20Agency%20(Hardcover)&body=I%20would%20like%20to%20pre-order%20the%20hardcover%20edition%20of%20The%20Alchemy%20of%20Agency.%0A%0AName%3A%0AOrganization%3A%0AQuantity%3A%0AShipping%20Address%3A" class="order-cta order-cta-gold">Pre-Order Hardcover</a>
+          <a href="mailto:jimmy.belotte@negplushealth.com?subject=Pre-Order%20Inquiry%20%E2%80%94%20The%20Alchemy%20of%20Agency%20(Hardcover)&body=I%20would%20like%20to%20pre-order%20the%20hardcover%20edition%20of%20The%20Alchemy%20of%20Agency.%0A%0AName%3A%0AOrganization%3A%0AQuantity%3A%0AShipping%20Address%3A" class="order-cta order-cta-gold">Pre-Order Hardcover</a>
         </div>
       </div>
       <div class="order-card fade-up delay-3">
@@ -670,7 +671,7 @@ footer { background: var(--black); color: rgba(255,255,255,0.55); padding: 60px 
         </div>
         <div class="order-card-body">
           <p class="order-detail">EPUB 3 format, available on Kindle, Apple Books, Google Play Books, Kobo, and all major digital platforms. Launch-week promotional pricing may be offered.</p>
-          <a href="mailto:consulting@negplushealth.com?subject=E-Book%20Notification%20%E2%80%94%20The%20Alchemy%20of%20Agency&body=Please%20notify%20me%20when%20the%20e-book%20edition%20of%20The%20Alchemy%20of%20Agency%20is%20available.%0A%0AName%3A%0AEmail%3A" class="order-cta order-cta-outline">Get Notified</a>
+          <a href="mailto:jimmy.belotte@negplushealth.com?subject=E-Book%20Notification%20%E2%80%94%20The%20Alchemy%20of%20Agency&body=Please%20notify%20me%20when%20the%20e-book%20edition%20of%20The%20Alchemy%20of%20Agency%20is%20available.%0A%0AName%3A%0AEmail%3A" class="order-cta order-cta-outline">Get Notified</a>
         </div>
       </div>
     </div>
@@ -695,7 +696,7 @@ footer { background: var(--black); color: rgba(255,255,255,0.55); padding: 60px 
           <p style="font-size:0.9rem;color:var(--gray);line-height:1.8;margin-bottom:0;">Bulk pricing is available for biopharma companies, life-sciences investors, executive MBA programs, clinical-development teams, and conference distributions. Contact the author directly to discuss team packs, the 60-minute Strategic Altitude Stack workshop, or course adoption with the Teaching Guide (Appendix B) and Executive Discussion Prompts (Appendix C).</p>
         </div>
         <div style="text-align:center;">
-          <a href="mailto:consulting@negplushealth.com?subject=Bulk%20Order%20Inquiry%20%E2%80%94%20The%20Alchemy%20of%20Agency&body=I%20am%20interested%20in%20a%20bulk%20order%20of%20The%20Alchemy%20of%20Agency.%0A%0AOrganization%3A%0AContact%20Name%3A%0AQuantity%20Needed%3A%0APurpose%20(team%2C%20course%2C%20event)%3A%0APreferred%20Format%3A%0ATimeline%3A" class="btn btn-gold" style="display:inline-block;">Inquire About Bulk Orders</a>
+          <a href="mailto:jimmy.belotte@negplushealth.com?subject=Bulk%20Order%20Inquiry%20%E2%80%94%20The%20Alchemy%20of%20Agency&body=I%20am%20interested%20in%20a%20bulk%20order%20of%20The%20Alchemy%20of%20Agency.%0A%0AOrganization%3A%0AContact%20Name%3A%0AQuantity%20Needed%3A%0APurpose%20(team%2C%20course%2C%20event)%3A%0APreferred%20Format%3A%0ATimeline%3A" class="btn btn-gold" style="display:inline-block;">Inquire About Bulk Orders</a>
           <p style="font-size:0.75rem;color:var(--gray-lt);margin-top:0.75rem;">Author-copy pricing available for orders of 10+</p>
         </div>
       </div>
@@ -707,7 +708,7 @@ footer { background: var(--black); color: rgba(255,255,255,0.55); padding: 60px 
 <section class="section" id="testimonials">
   <div class="container">
     <span class="section-label">Endorsements</span>
-    <h2 class="section-title">What <em>Readers</em> Are Saying</h2>
+    <h2 class="section-title">Advance <em>Endorsements</em></h2>
     <div class="divider"></div>
     <p class="lead">Advance endorsements will be shared here as they are confirmed. The manuscript has been reviewed by faculty at Brandeis University, practicing physicians, pharmaceutical executives, and business leaders.</p>
 
@@ -789,7 +790,7 @@ footer { background: var(--black); color: rgba(255,255,255,0.55); padding: 60px 
         </div>
         <div class="news-card-body">
           <p>Dr. Belotte's first STAT First Opinion piece, planned for launch week, connects the Strategic Altitude Stack to current policy inflection points — Medicare negotiation, BIOSECURE, and Project Optimus.</p>
-          <a href="mailto:consulting@negplushealth.com?subject=Media%20Inquiry%20%E2%80%94%20The%20Alchemy%20of%20Agency" class="news-read-more">Media Inquiries →</a>
+          <a href="mailto:jimmy.belotte@negplushealth.com?subject=Media%20Inquiry%20%E2%80%94%20The%20Alchemy%20of%20Agency" class="news-read-more">Media Inquiries →</a>
         </div>
       </div>
       <div class="news-card fade-up delay-3">
@@ -810,7 +811,7 @@ footer { background: var(--black); color: rgba(255,255,255,0.55); padding: 60px 
         <h3 style="font-size:1.1rem;font-weight:800;color:var(--text-dark);margin-bottom:0.3rem;">Stay Informed</h3>
         <p style="font-size:0.88rem;color:var(--gray);line-height:1.6;">Receive op-ed alerts, speaking announcements, and book news directly from the author.</p>
       </div>
-      <a href="mailto:consulting@negplushealth.com?subject=Subscribe%20%E2%80%94%20The%20Alchemy%20of%20Agency%20Updates&body=Please%20add%20me%20to%20the%20mailing%20list%20for%20updates%20about%20The%20Alchemy%20of%20Agency.%0A%0AName%3A%0AOrganization%3A%0AEmail%3A" class="btn btn-gold" style="white-space:nowrap;flex-shrink:0;">Subscribe for Updates</a>
+      <a href="mailto:jimmy.belotte@negplushealth.com?subject=Subscribe%20%E2%80%94%20The%20Alchemy%20of%20Agency%20Updates&body=Please%20add%20me%20to%20the%20mailing%20list%20for%20updates%20about%20The%20Alchemy%20of%20Agency.%0A%0AName%3A%0AOrganization%3A%0AEmail%3A" class="btn btn-gold" style="white-space:nowrap;flex-shrink:0;">Subscribe for Updates</a>
     </div>
   </div>
 </section>
@@ -904,7 +905,7 @@ footer { background: var(--black); color: rgba(255,255,255,0.55); padding: 60px 
         </div>
         <h4>Author Bio</h4>
         <p>Short and long-form bios of Dr. Jimmy Belotte, MD, PhD, MBA, FACOG — suitable for programs, media profiles, and event materials.</p>
-        <a href="mailto:consulting@negplushealth.com?subject=Media%20Kit%20Request%20%E2%80%94%20Author%20Bio" class="media-link">Request Bio →</a>
+        <a href="mailto:jimmy.belotte@negplushealth.com?subject=Media%20Kit%20Request%20%E2%80%94%20Author%20Bio" class="media-link">Request Bio →</a>
       </div>
       <div class="media-card fade-up delay-2">
         <div class="media-icon">
@@ -912,7 +913,7 @@ footer { background: var(--black); color: rgba(255,255,255,0.55); padding: 60px 
         </div>
         <h4>Author Photo &amp; Book Cover</h4>
         <p>High-resolution author headshot and book cover art for print and digital media. Available in JPEG and PNG formats.</p>
-        <a href="mailto:consulting@negplushealth.com?subject=Media%20Kit%20Request%20%E2%80%94%20Photos" class="media-link">Request Images →</a>
+        <a href="mailto:jimmy.belotte@negplushealth.com?subject=Media%20Kit%20Request%20%E2%80%94%20Photos" class="media-link">Request Images →</a>
       </div>
       <div class="media-card fade-up">
         <div class="media-icon">
@@ -920,7 +921,7 @@ footer { background: var(--black); color: rgba(255,255,255,0.55); padding: 60px 
         </div>
         <h4>Press Release &amp; One-Sheet</h4>
         <p>Official publication announcement press release and a one-page book summary suitable for media outreach and event programs.</p>
-        <a href="mailto:consulting@negplushealth.com?subject=Media%20Kit%20Request%20%E2%80%94%20Press%20Release" class="media-link">Request Press Release →</a>
+        <a href="mailto:jimmy.belotte@negplushealth.com?subject=Media%20Kit%20Request%20%E2%80%94%20Press%20Release" class="media-link">Request Press Release →</a>
       </div>
       <div class="media-card fade-up delay-2">
         <div class="media-icon">
@@ -928,12 +929,12 @@ footer { background: var(--black); color: rgba(255,255,255,0.55); padding: 60px 
         </div>
         <h4>Interview &amp; Q&amp;A Topics</h4>
         <p>Suggested interview questions, podcast talking points, and discussion topics for media appearances, aligned to current industry news.</p>
-        <a href="mailto:consulting@negplushealth.com?subject=Media%20Kit%20Request%20%E2%80%94%20Interview%20Topics" class="media-link">Request Topics →</a>
+        <a href="mailto:jimmy.belotte@negplushealth.com?subject=Media%20Kit%20Request%20%E2%80%94%20Interview%20Topics" class="media-link">Request Topics →</a>
       </div>
     </div>
     <div style="margin-top:2.5rem;text-align:center;" class="fade-up">
       <p style="font-size:0.9rem;color:var(--gray);margin-bottom:1.25rem;">For all media inquiries, review copies, or interview requests:</p>
-      <a href="mailto:consulting@negplushealth.com?subject=Media%20Inquiry%20%E2%80%94%20The%20Alchemy%20of%20Agency" class="btn btn-gold">Contact Press</a>
+      <a href="mailto:jimmy.belotte@negplushealth.com?subject=Media%20Inquiry%20%E2%80%94%20The%20Alchemy%20of%20Agency" class="btn btn-gold">Contact Press</a>
     </div>
   </div>
 </section>
@@ -979,7 +980,7 @@ footer { background: var(--black); color: rgba(255,255,255,0.55); padding: 60px 
             </div>
             <div>
               <div style="font-size:0.72rem;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--gold);margin-bottom:0.2rem;">Email</div>
-              <a href="mailto:consulting@negplushealth.com" style="font-size:0.9rem;font-weight:600;color:var(--text-dark);text-decoration:none;">consulting@negplushealth.com</a>
+              <a href="mailto:jimmy.belotte@negplushealth.com" style="font-size:0.9rem;font-weight:600;color:var(--text-dark);text-decoration:none;">jimmy.belotte@negplushealth.com</a>
             </div>
           </div>
           <div class="contact-row">
@@ -1137,17 +1138,17 @@ function formToMailto(formEl, to, subject, fields) {
 }
 
 const tForm = document.getElementById('testimonialForm');
-if (tForm) formToMailto(tForm, 'consulting@negplushealth.com', 'Endorsement — The Alchemy of Agency', [
+if (tForm) formToMailto(tForm, 'jimmy.belotte@negplushealth.com', 'Endorsement — The Alchemy of Agency', [
   {label:'Name', name:'name'}, {label:'Title', name:'title'}, {label:'Quote', name:'quote'}, {label:'Email', name:'email'}, {label:'Permission', name:'consent'}
 ]);
 
 const sForm = document.getElementById('speakingForm');
-if (sForm) formToMailto(sForm, 'consulting@negplushealth.com', 'Speaking Request — The Alchemy of Agency', [
+if (sForm) formToMailto(sForm, 'jimmy.belotte@negplushealth.com', 'Speaking Request — The Alchemy of Agency', [
   {label:'Name', name:'name'}, {label:'Organization', name:'org'}, {label:'Event', name:'event'}, {label:'Date', name:'date'}, {label:'Format', name:'format'}, {label:'Email', name:'email'}
 ]);
 
 const cForm = document.getElementById('contactForm');
-if (cForm) formToMailto(cForm, 'consulting@negplushealth.com', 'Book Inquiry — The Alchemy of Agency', [
+if (cForm) formToMailto(cForm, 'jimmy.belotte@negplushealth.com', 'Book Inquiry — The Alchemy of Agency', [
   {label:'Name', name:'name'}, {label:'Email', name:'email'}, {label:'Organization', name:'org'}, {label:'Purpose', name:'purpose'}, {label:'Message', name:'message'}
 ]);
 </script>
